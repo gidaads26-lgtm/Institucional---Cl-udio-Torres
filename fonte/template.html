@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITULO_SEO}}</title>
+<meta name="claude:search" content="Site institucional de uma página de um hipnoterapeuta clínico especialista em ansiedade. A pessoa conhece o método, os temas atendidos, as etapas do atendimento, assiste a depoimentos em vídeo, lê as dúvidas frequentes e agenda a consulta pelo WhatsApp. Visual editorial claro com azul-marinho, títulos com serifa e itálico cobre e um selo redondo. Landing page de terapeuta.">
+<meta name="description" content="{{DESCRICAO}}">
+<link rel="canonical" href="{{DOMINIO}}/">
+<meta name="theme-color" content="#0D1D41">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="{{NOME}}">
+<meta property="og:title" content="{{TITULO_SEO}}">
+<meta property="og:description" content="{{DESCRICAO}}">
+<meta property="og:url" content="{{DOMINIO}}/">
+<meta property="og:image" content="{{DOMINIO}}/og-image.jpg?v={{OG_V}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Retrato de {{NOME}}, {{PROFISSAO}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{TITULO_SEO}}">
+<meta name="twitter:description" content="{{DESCRICAO}}">
+<meta name="twitter:image" content="{{DOMINIO}}/og-image.jpg?v={{OG_V}}">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{{JSONLD}}</script>
+<style>
+:root{
+  --algodao:#F6F4EF; --branco:#FFFFFF; --pedra:#E4E1D9; --pedra-2:#EDEAE3;
+  --marinho:#0D1D41; --marinho-2:#16295A; --noite:#08132E;
+  --cobre:#A4643F; --cobre-escuro:#8B5232; --cobre-claro:#D6A07C;
+  --ceu:#90A8CC; --ceu-claro:#C9D6EA;
+  --tinta:#1A2238; --suave:#4A5266; --linha:#DCD8CE;
+  --claro-sobre-escuro:#E9EDF5; --suave-sobre-escuro:#B4C0D6;
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --serif:"Fraunces", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --margem:clamp(1.25rem, 4.5vw, 2.75rem);
+  --largura:1200px;
+  --topo:76px;
+  interpolate-size:allow-keywords;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--topo) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--algodao);color:var(--tinta);font-family:var(--sans);font-size:1.09375rem;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+*{-webkit-tap-highlight-color:transparent}
+img,svg,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--cobre);outline-offset:3px;border-radius:6px}
+.escuro :focus-visible{outline-color:var(--cobre-claro)}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:fixed;left:1rem;top:-4rem;z-index:100;background:var(--marinho);color:#fff;padding:.7rem 1rem;border-radius:999px;text-decoration:none}
+.pular:focus{top:1rem}
+.caixa{width:100%;max-width:calc(var(--largura) + var(--margem)*2);margin:0 auto;padding:0 var(--margem)}
+section{position:relative}
+.secao{padding:clamp(4.5rem,9vw,7.5rem) 0}
+
+/* Tipografia */
+h1,h2,h3{font-family:var(--serif);font-weight:340;font-variation-settings:"opsz" 144;letter-spacing:-.02em;margin:0;color:var(--marinho)}
+h1{font-size:clamp(2.55rem,5.3vw,4.55rem);line-height:1.04}
+h2{font-size:clamp(2rem,3.7vw,3.15rem);line-height:1.1}
+h3{font-size:1.45rem;line-height:1.25;font-weight:420;font-variation-settings:"opsz" 36;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;font-weight:300;color:var(--cobre)}
+.escuro h1,.escuro h2,.escuro h3{color:#fff}
+.escuro h2 em{color:var(--ceu)}
+p{margin:0}
+.rotulo{display:inline-flex;align-items:center;gap:.8rem;font-size:.8125rem;font-weight:600;letter-spacing:.06em;color:var(--cobre-escuro);margin:0 0 1.1rem}
+.rotulo .fio{display:block;width:44px;height:1px;background:currentColor;transform-origin:left center;opacity:.7}
+.escuro .rotulo{color:var(--cobre-claro)}
+.cabeca{max-width:40rem}
+.cabeca p.apoio{margin-top:1.1rem;color:var(--suave)}
+.escuro .cabeca p.apoio{color:var(--suave-sobre-escuro)}
+
+/* Botões */
+.btn{position:relative;isolation:isolate;overflow:visible;display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:3.5rem;padding:.85rem 1.6rem;border-radius:999px;font-weight:600;font-size:1rem;line-height:1.2;text-decoration:none;text-align:center;transition:transform .18s var(--ease),color .22s var(--ease)}
+.btn svg{width:1.25rem;height:1.25rem;flex:none}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--preench,var(--ceu));clip-path:inset(0 50% 0 50% round 999px);transition:clip-path .45s var(--ease)}
+.efeitos{position:absolute;inset:0;z-index:1;border-radius:inherit;overflow:hidden;pointer-events:none}
+.efeitos::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-130%)}
+.btn.brilha .efeitos::after{animation:brilho 1.1s var(--ease) forwards}
+.halo{position:absolute;inset:0;z-index:-2;border-radius:inherit;box-shadow:0 0 0 1.5px var(--halo,var(--marinho));opacity:0;pointer-events:none}
+.btn.brilha .halo,.btn.respira .halo{animation:halo 1.3s var(--ease) .2s}
+@keyframes halo{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(1.06,1.42)}}
+.btn-claro{--halo:var(--cobre-claro)}
+.btn .ico-wa{transition:transform .25s var(--ease)}
+.btn:active .ico-wa{transform:scale(1.18) rotate(-10deg)}
+[data-ig] svg{transition:transform .3s var(--ease)}
+[data-ig] svg circle:first-of-type{transform-box:fill-box;transform-origin:center;transition:transform .35s var(--ease)}
+[data-ig]:active svg{transform:rotate(-10deg) scale(1.1)}
+[data-ig]:active svg circle:first-of-type,[data-ig].clique svg circle:first-of-type{transform:scale(.45)}
+[data-ig].clique svg circle:first-of-type{animation:obturador .7s var(--ease)}
+@keyframes obturador{0%,100%{transform:scale(1)}40%{transform:scale(.4)}}
+@media (hover:hover){[data-ig]:hover svg circle:first-of-type{transform:scale(.6)}}
+.btn.brilha .ico-wa{animation:balanca .9s var(--ease) .15s}
+@keyframes brilho{to{transform:translateX(130%)}}
+@keyframes balanca{0%,100%{transform:rotate(0)}20%{transform:rotate(-14deg)}45%{transform:rotate(11deg)}70%{transform:rotate(-6deg)}}
+.btn-primario{background:var(--marinho);color:#fff;--preench:var(--ceu)}
+.btn-claro{background:var(--algodao);color:var(--marinho);--preench:var(--cobre-claro)}
+.btn-contorno{background:transparent;color:var(--marinho);box-shadow:inset 0 0 0 1.5px var(--marinho);--preench:var(--marinho)}
+.escuro .btn-contorno{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55);--preench:#fff}
+@media (hover:hover){
+  .btn:hover::before{clip-path:inset(0 0 0 0 round 999px)}
+  .btn-primario:hover{color:var(--marinho)}
+  .btn-contorno:hover{color:#fff}
+  .escuro .btn-contorno:hover{color:var(--marinho)}
+}
+.btn:focus-visible::before{clip-path:inset(0 0 0 0 round 999px)}
+.btn-primario:focus-visible{color:var(--marinho)}
+.btn:active{transform:scale(.97)}
+.onda{position:absolute;z-index:0;border-radius:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:currentColor;opacity:.28;pointer-events:none;transform:scale(0);animation:onda .6s var(--ease) forwards}
+@keyframes onda{to{transform:scale(var(--escala,30));opacity:0}}
+.btn>span:not(.efeitos):not(.halo),.btn>svg{position:relative;z-index:2}
+
+/* Ícones redondos */
+.ico-redondo{position:relative;isolation:isolate;overflow:hidden;display:inline-grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:50%;box-shadow:inset 0 0 0 1.5px currentColor;text-decoration:none;flex:none;transition:color .25s var(--ease),transform .18s var(--ease)}
+.ico-redondo svg{width:1.2rem;height:1.2rem;position:relative;z-index:2}
+.ico-redondo::before{content:"";position:absolute;inset:0;border-radius:50%;background:currentColor;transform:scale(0);transition:transform .35s var(--ease);z-index:-1}
+.ico-redondo .so-icone{color:inherit}
+@media (hover:hover){.ico-redondo:hover::before{transform:scale(1)}.ico-redondo:hover svg{color:var(--fundo-ico,var(--marinho))}}
+.ico-redondo:focus-visible::before{transform:scale(1)}
+.ico-redondo:focus-visible svg{color:var(--fundo-ico,var(--marinho))}
+.ico-redondo:active{transform:scale(.92)}
+.ico-redondo:active::before{transform:scale(1)}
+.ico-redondo:active svg{color:var(--fundo-ico,var(--marinho))}
+
+/* Cabeçalho */
+.cabecalho{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--topo);transition:transform .35s var(--ease)}
+.cabecalho::before{content:"";position:absolute;inset:0;background:rgba(246,244,239,.86);-webkit-backdrop-filter:blur(14px) saturate(1.2);backdrop-filter:blur(14px) saturate(1.2);opacity:0;transition:opacity .3s var(--ease);box-shadow:0 1px 0 rgba(13,29,65,.08)}
+.rolado .cabecalho::before{opacity:1}
+.oculto .cabecalho{transform:translateY(-100%)}
+.cabecalho .caixa{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
+.marca{display:flex;align-items:center;gap:.75rem;text-decoration:none;min-height:44px}
+.logo{width:2.6rem;height:2.6rem;color:var(--marinho);flex:none}
+.logo .ponto{fill:var(--cobre)}
+.marca-texto{display:flex;flex-direction:column;line-height:1.2}
+.marca-texto strong{font-family:var(--serif);font-weight:450;font-size:1.06rem;color:var(--marinho);font-variation-settings:"opsz" 24}
+.marca-texto small{font-size:.75rem;color:var(--suave);letter-spacing:.02em}
+.menu{display:flex;align-items:center;gap:.4rem}
+.menu a{position:relative;text-decoration:none;font-size:.95rem;font-weight:500;color:var(--tinta);padding:.6rem .8rem;border-radius:999px;transition:color .2s var(--ease)}
+.menu a::after{content:"";position:absolute;left:50%;bottom:.2rem;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--cobre);transform:scale(0);transition:transform .3s var(--ease)}
+.menu a.ativo::after{transform:scale(1)}
+@media (hover:hover){.menu a:hover{color:var(--cobre-escuro)}}
+.cabecalho .btn{min-height:2.9rem;padding:.6rem 1.15rem;font-size:.93rem}
+.progresso{position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--cobre);transform-origin:left;transform:scaleX(0)}
+.abre-menu{display:none;width:3rem;height:3rem;border-radius:50%;position:relative;z-index:61}
+.abre-menu i{position:absolute;left:50%;width:22px;height:1.6px;margin-left:-11px;background:var(--marinho);border-radius:2px;transition:transform .35s var(--ease),background .3s}
+.abre-menu i:nth-child(1){top:calc(50% - 4px)}
+.abre-menu i:nth-child(2){top:calc(50% + 4px);transform:scaleX(.62);transform-origin:right center}
+.abre-menu::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--marinho);opacity:0;transform:scale(.4);transition:transform .35s var(--ease),opacity .35s var(--ease)}
+.abre-menu:active::before{opacity:.1;transform:scale(1)}
+.abre-menu:active i:nth-child(2),.abre-menu:focus-visible i:nth-child(2){transform:scaleX(1)}
+@media (hover:hover){.abre-menu:hover i:nth-child(2){transform:scaleX(1)}}
+.menu-aberto .abre-menu::before{background:#fff;opacity:.12;transform:scale(1)}
+.menu-aberto .abre-menu i{background:#fff}
+.menu-aberto .abre-menu i:nth-child(1){transform:translateY(4px) rotate(45deg)}
+.menu-aberto .abre-menu i:nth-child(2),.menu-aberto .abre-menu:hover i:nth-child(2),.menu-aberto .abre-menu:active i:nth-child(2){transform:translateY(-4px) rotate(-45deg);transform-origin:center}
+.painel{position:fixed;inset:0;z-index:60;background:var(--marinho);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--topo) + 1rem) var(--margem) 2rem;clip-path:ellipse(130% 0% at 50% 0%);visibility:hidden;transition:clip-path .6s var(--ease),visibility 0s .6s}
+.menu-aberto .painel{clip-path:ellipse(130% 140% at 50% 0%);visibility:visible;transition:clip-path .6s var(--ease),visibility 0s}
+.painel nav{display:flex;flex-direction:column;gap:.25rem}
+.painel nav a{font-family:var(--serif);font-weight:320;font-size:2.15rem;line-height:1.2;text-decoration:none;padding:.35rem 0;display:flex;align-items:center;gap:.8rem;opacity:0;transform:translateY(14px);transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.painel nav a::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cobre-claro);transform:scale(0);transition:transform .3s var(--ease)}
+.painel nav a.ativo::before{transform:scale(1)}
+.painel .painel-acoes{margin-top:2.2rem;display:flex;flex-direction:column;gap:.8rem;opacity:0;transform:translateY(14px);transition:opacity .35s var(--ease),transform .45s var(--ease)}
+.menu-aberto .painel nav a,.menu-aberto .painel .painel-acoes{opacity:1;transform:none}
+.menu-aberto .painel nav a:nth-child(1){transition-delay:.14s}
+.menu-aberto .painel nav a:nth-child(2){transition-delay:.19s}
+.menu-aberto .painel nav a:nth-child(3){transition-delay:.24s}
+.menu-aberto .painel nav a:nth-child(4){transition-delay:.29s}
+.menu-aberto .painel nav a:nth-child(5){transition-delay:.34s}
+.menu-aberto .painel .painel-acoes{transition-delay:.4s}
+.painel .btn{width:100%}
+.painel-marca{position:absolute;right:-70px;bottom:-60px;width:300px;height:300px;color:#fff;opacity:0;transform:rotate(-30deg) scale(.8);transition:transform 1s var(--ease),opacity .8s var(--ease);pointer-events:none}
+.painel-marca svg{width:100%;height:100%}
+.painel-marca .ponto{fill:var(--cobre-claro)}
+.menu-aberto .painel-marca{opacity:.09;transform:none;transition-delay:.2s}
+.painel nav a:active{transform:translateX(8px)}
+.menu-aberto{overflow:hidden}
+.menu-aberto .cabecalho{z-index:70;transform:none}
+.menu-aberto .cabecalho::before,.menu-aberto .progresso{opacity:0}
+.menu-aberto .marca{position:relative;z-index:61;color:#fff}
+.menu-aberto .marca strong,.menu-aberto .marca small{color:#fff}
+.menu-aberto .logo{color:#fff}
+.menu-aberto .logo .ponto{fill:var(--cobre-claro)}
+
+/* Hero */
+.hero{padding-top:calc(var(--topo) + clamp(1.5rem,4vw,3rem));padding-bottom:clamp(2.5rem,6vw,4.5rem)}
+.hero-grade{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);grid-template-areas:"texto foto";column-gap:clamp(2rem,5vw,4.5rem);align-items:center;max-width:none;padding-left:max(var(--margem),calc((100vw - var(--largura))/2));padding-right:0}
+.hero-texto{grid-area:texto;align-self:center;padding:1rem 0 2rem}
+.hero h1{max-width:12ch}
+.hero-sub{margin-top:1.4rem;max-width:31rem;color:var(--suave);font-size:1.12rem}
+.hero .btn{margin-top:2rem}
+.hero-foto{grid-area:foto;position:relative}
+.foto-arco{position:relative;aspect-ratio:1/1.04;max-height:calc(100svh - var(--topo) - 2rem);min-height:440px;width:100%;border-radius:50% 0 0 50% / 50% 0 0 50%;overflow:hidden;background:var(--pedra)}
+.foto-arco img{width:100%;height:100%;object-fit:cover;object-position:52% 30%}
+.foto-arco .paralaxe{position:absolute;inset:-6% 0;will-change:transform}
+.foto-arco .paralaxe img{height:100%}
+.selo{position:absolute;left:-2.2rem;bottom:9%;width:clamp(112px,11vw,152px);aspect-ratio:1;border-radius:50%;background:var(--marinho);color:#fff;box-shadow:0 18px 40px -18px rgba(13,29,65,.55)}
+.selo svg{width:100%;height:100%}
+.selo .selo-anel{transform-origin:50% 50%}
+.selo text{font-family:var(--sans);font-size:9.2px;font-weight:600;letter-spacing:.12em;fill:var(--ceu-claro)}
+.selo .onda-marca{stroke:#fff}
+.selo .ponto{fill:var(--cobre-claro)}
+.destaques{grid-area:destaques;align-self:start;list-style:none;margin:2.4rem 0 0;padding:1.6rem 0 0;border-top:1px solid var(--linha);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem;max-width:34rem}
+.destaques li{display:flex;gap:.85rem;align-items:flex-start;font-size:.95rem;line-height:1.5;color:var(--suave)}
+.destaques strong{display:block;color:var(--tinta);font-weight:600}
+.anel-ico{position:relative;width:2.75rem;height:2.75rem;border-radius:50%;display:grid;place-items:center;box-shadow:inset 0 0 0 1px var(--linha);color:var(--cobre-escuro);flex:none}
+.anel-ico svg{width:1.3rem;height:1.3rem}
+.anel-ico::after{content:"";position:absolute;inset:-3px;border-radius:50%;background:radial-gradient(circle at 50% 0,var(--cobre) 0 2.5px,transparent 3px)}
+.escuro .anel-ico{box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);color:var(--cobre-claro)}
+.escuro .anel-ico::after{background:radial-gradient(circle at 50% 0,var(--cobre-claro) 0 2.5px,transparent 3px)}
+
+/* Entrada orquestrada da Hero */
+.js .hero .rotulo,.js .hero-sub,.js .hero .btn,.js .destaques li{opacity:0;transform:translateY(14px)}
+.js .hero h1{clip-path:inset(50% 0 50% 0);transform:translateY(10px)}
+.js .hero .foto-arco{clip-path:inset(50% 0 50% 0)}
+.js .hero .foto-arco img{transform:scale(1.08)}
+.js .selo{opacity:0;transform:scale(.6)}
+.js .hero .rotulo .fio{transform:scaleX(0)}
+.carregado .hero .rotulo{animation:sobe .6s var(--ease) .05s forwards}
+.carregado .hero .rotulo .fio{animation:respira-fio 1.4s var(--ease) .3s forwards}
+.carregado .hero h1{animation:abre .95s var(--ease) .15s forwards}
+.carregado .hero-sub{animation:sobe .7s var(--ease) .5s forwards}
+.carregado .hero .btn{animation:sobe .7s var(--ease) .62s forwards}
+.carregado .hero .foto-arco{animation:abre-foto 1.15s var(--ease) .25s forwards}
+.carregado .hero .foto-arco img{animation:assenta 1.6s var(--ease) .25s forwards}
+.carregado .selo{animation:selo-entra .8s var(--ease) .95s forwards}
+.carregado .destaques li:nth-child(1){animation:sobe .6s var(--ease) .8s forwards}
+.carregado .destaques li:nth-child(2){animation:sobe .6s var(--ease) .9s forwards}
+.carregado .selo svg{animation:respira 5.5s ease-in-out 1.8s infinite}
+.hero-fora .selo svg{animation-play-state:paused}
+@keyframes sobe{to{opacity:1;transform:none}}
+@keyframes abre{to{clip-path:inset(-20% -4% -20% -4%);transform:none}}
+@keyframes abre-foto{to{clip-path:inset(0 0 0 0)}}
+@keyframes assenta{to{transform:scale(1)}}
+@keyframes selo-entra{to{opacity:1;transform:scale(1)}}
+@keyframes respira{0%,100%{transform:scale(1)}45%{transform:scale(1.045)}}
+@keyframes respira-fio{0%{transform:scaleX(.15)}55%{transform:scaleX(1.7)}100%{transform:scaleX(1)}}
+
+/* Revelações ao rolar */
+.js [data-revela] .rotulo .fio{transform:scaleX(0)}
+.js [data-revela].visivel .rotulo .fio{animation:respira-fio 1.4s var(--ease) .1s forwards}
+.js [data-revela] h2{clip-path:inset(50% 0 50% 0);transform:translateY(10px);transition:clip-path .9s var(--ease) .08s,transform .9s var(--ease) .08s}
+.js [data-revela].visivel h2{clip-path:inset(-20% -4% -20% -4%);transform:none}
+.js [data-revela] .entra{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .7s var(--ease);transition-delay:calc(.18s + var(--i,0) * .07s)}
+.js [data-revela].visivel .entra{opacity:1;transform:none}
+.js [data-revela] .foto-abre{clip-path:inset(50% 0 50% 0);transition:clip-path 1.1s var(--ease)}
+.js [data-revela] .foto-abre img{transform:scale(1.08);transition:transform 1.5s var(--ease)}
+.js [data-revela].visivel .foto-abre{clip-path:inset(0 0 0 0)}
+.js [data-revela].visivel .foto-abre img{transform:scale(1)}
+
+/* Antes de tudo */
+.antes{padding:clamp(4.5rem,9vw,7.5rem) 0 0}
+.antes-grade{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch;padding-left:max(var(--margem),calc((100vw - var(--largura))/2))}
+.antes-texto{padding:0 clamp(2rem,5vw,4.5rem) clamp(4.5rem,8vw,6.5rem) 0}
+.destaque-frase{margin-top:1.6rem;font-family:var(--serif);font-size:clamp(1.3rem,2vw,1.55rem);line-height:1.4;font-weight:360;color:var(--marinho);font-variation-settings:"opsz" 36;padding-left:1.2rem;border-left:2px solid var(--cobre)}
+.antes-texto .apoio{margin-top:1.3rem;color:var(--suave)}
+.antes-texto .btn{margin-top:2rem}
+.painel-frases{background:var(--marinho);color:var(--claro-sobre-escuro);border-radius:28px 0 0 0;padding:clamp(2.5rem,5vw,4.5rem) max(var(--margem),calc((100vw - var(--largura))/2)) clamp(2.5rem,5vw,4.5rem) clamp(2rem,4vw,4rem);display:flex;flex-direction:column;justify-content:center}
+.painel-frases .legenda{font-size:.85rem;color:var(--suave-sobre-escuro);margin-bottom:1.4rem}
+.frases{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.frases li{position:relative;padding:1.15rem 0 1.15rem 2.4rem;border-top:1px solid rgba(255,255,255,.12);font-family:var(--serif);font-weight:320;font-size:clamp(1.12rem,1.6vw,1.3rem);line-height:1.45;color:#fff;font-variation-settings:"opsz" 24;transition:color .4s var(--ease)}
+.frases li:last-child{border-bottom:1px solid rgba(255,255,255,.12)}
+.frases li::before{content:"";position:absolute;left:.25rem;top:1.62rem;width:.85rem;height:.85rem;border-radius:50%;box-shadow:inset 0 0 0 1.2px var(--ceu);transition:transform .45s var(--ease),background .4s}
+.frases li.no-centro::before{transform:scale(1.25);background:var(--ceu)}
+
+/* Método */
+.metodo{background:var(--branco)}
+.metodo .cabeca{margin-bottom:clamp(2.5rem,5vw,3.5rem)}
+.grade-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem}
+.pilar{position:relative;background:var(--algodao);border-radius:24px;padding:2.1rem 1.9rem 2.2rem;transition:transform .3s var(--ease)}
+.pilar .anel-ico{margin-bottom:1.6rem;background:var(--branco)}
+.pilar h3{margin-bottom:.7rem}
+.etiqueta{display:inline-block;font-size:.8rem;font-weight:600;color:var(--cobre-escuro);background:var(--pedra-2);border-radius:999px;padding:.32rem .8rem;margin-bottom:1rem;letter-spacing:.01em}
+.pilar p{color:var(--suave);font-size:1rem;line-height:1.65}
+@media (hover:hover){.pilar:hover,.tema:hover{transform:translateY(-4px)}}
+.pilar:active,.tema:active{transform:scale(.985)}
+
+/* Objetivos */
+.objetivos{background:var(--pedra-2);padding:clamp(3.5rem,6vw,4.5rem) 0}
+.objetivos h2{font-size:clamp(1.65rem,2.6vw,2.15rem);margin-bottom:2.2rem}
+.lista-objetivos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.lista-objetivos li{display:flex;flex-direction:column;gap:1rem;padding:0 1.6rem;border-left:1px solid var(--linha);font-size:1rem;line-height:1.55;color:var(--tinta)}
+.lista-objetivos li:first-child{padding-left:0;border-left:0}
+.lista-objetivos .anel-ico{background:var(--algodao)}
+
+/* Atendimentos */
+.atendimentos .cabeca{margin-bottom:clamp(2.5rem,5vw,3.5rem)}
+.tema{background:var(--branco);border-radius:24px;padding:2.1rem 1.9rem 2.2rem;box-shadow:inset 0 0 0 1px var(--linha);transition:transform .3s var(--ease)}
+.tema .etiqueta{background:var(--marinho);color:#fff}
+.tema h3{margin-bottom:.8rem}
+.tema p{color:var(--suave);font-size:1rem;line-height:1.65}
+
+/* Carrossel (celular) e indicadores */
+.pontos{display:none}
+
+/* Como funciona */
+.como{background:var(--branco)}
+.como .cabeca{margin-bottom:clamp(2.8rem,5vw,4rem)}
+.linha-caixa{position:relative}
+.linha-tempo{position:relative;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2rem}
+.linha-caixa .trilho{position:absolute;left:1.6rem;right:1.6rem;top:1.6rem;height:1px;background:var(--linha)}
+.linha-caixa .trilho i{position:absolute;inset:0;background:var(--cobre);transform-origin:left;transform:scaleX(0);transition:transform 1.6s var(--ease) .2s}
+.visivel .linha-caixa .trilho i{transform:scaleX(1)}
+.passo{position:relative}
+.num{position:relative;z-index:1;width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;background:var(--branco);box-shadow:inset 0 0 0 1.2px var(--cobre);font-family:var(--serif);font-size:1.15rem;color:var(--cobre-escuro);margin-bottom:1.4rem}
+.passo h3{font-size:1.25rem;margin-bottom:.55rem}
+.passo p{color:var(--suave);font-size:1rem;line-height:1.65}
+.nota{margin-top:1rem;font-size:.95rem;line-height:1.6;color:var(--tinta);background:var(--algodao);border-radius:16px;padding:1rem 1.1rem;border-left:2px solid var(--cobre)}
+.como .acao{margin-top:3rem}
+
+/* Local */
+.local-grade{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.local .cabeca{margin-bottom:2rem}
+.consultorio{border-radius:24px;overflow:hidden;aspect-ratio:4/3;background:var(--marinho)}
+.consultorio img{width:100%;height:100%;object-fit:cover}
+.consultorio-fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.consultorio-fotos .foto-abre{border-radius:24px;overflow:hidden;aspect-ratio:3/4;background:var(--pedra)}
+.consultorio-fotos .foto-abre:nth-child(2){margin-top:3.5rem}
+.consultorio-fotos img{width:100%;height:100%;object-fit:cover}
+.consultorio-vazio{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;color:var(--claro-sobre-escuro);text-align:center;padding:2rem}
+.consultorio-vazio svg{width:120px;height:120px;opacity:.9}
+.consultorio-vazio text{font-family:var(--sans);font-size:9.2px;font-weight:600;letter-spacing:.12em;fill:var(--ceu-claro)}
+.consultorio-vazio .onda-marca{stroke:#fff}
+.consultorio-vazio .ponto{fill:var(--cobre-claro)}
+.consultorio-vazio p{font-family:var(--serif);font-size:1.3rem;font-weight:320;color:#fff}
+.cartoes-local{display:flex;flex-direction:column;gap:1.2rem}
+.cartao-local{background:var(--branco);border-radius:24px;padding:1.9rem;box-shadow:inset 0 0 0 1px var(--linha)}
+.cartao-local h3{font-size:1.3rem;margin-bottom:.6rem;display:flex;align-items:center;gap:.8rem}
+.cartao-local p{color:var(--suave);font-size:1rem}
+.cartao-local .link-mapa{display:inline-flex;align-items:center;gap:.4rem;margin-top:.9rem;min-height:44px;color:var(--cobre-escuro);font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.cartao-local .link-mapa svg{width:1rem;height:1rem;flex:none}
+.cartao-local ul{list-style:none;margin:1rem 0 1.5rem;padding:0;display:flex;flex-direction:column;gap:.6rem}
+.cartao-local li{display:flex;gap:.7rem;align-items:center;font-size:1rem;color:var(--tinta)}
+.cartao-local li svg{width:1.15rem;height:1.15rem;color:var(--cobre-escuro);flex:none}
+.cartao-online{background:var(--marinho);box-shadow:none;color:var(--claro-sobre-escuro)}
+.cartao-online h3{color:#fff}
+.cartao-online p{color:var(--suave-sobre-escuro)}
+.cartao-online li{color:#fff}
+.cartao-online li svg{color:var(--cobre-claro)}
+
+/* Depoimentos */
+.depoimentos{background:var(--branco)}
+.depoimentos .cabeca{margin-bottom:clamp(2.5rem,5vw,3.5rem)}
+.grade-dep{display:grid;gap:1.4rem;grid-template-columns:repeat(var(--qtd,3),minmax(0,1fr))}
+.dep-item{margin:0}
+.dep{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center;gap:2.3rem;padding:.9rem 2.9rem .9rem .9rem;border-radius:26px;text-align:left;color:#fff;overflow:hidden;isolation:isolate;background:radial-gradient(120% 130% at 100% 0%,#1C3471 0%,var(--marinho) 52%,var(--noite) 100%);transition:transform .3s var(--ease)}
+.dep::before,.dep::after{content:"";position:absolute;z-index:-1;border-radius:50%;border:1px solid rgba(255,255,255,.1);pointer-events:none}
+.dep::before{width:250px;height:250px;right:-90px;top:-60px}
+.dep::after{width:150px;height:150px;right:-40px;top:-10px;border-color:rgba(214,160,124,.16)}
+.dep-thumb{position:relative}
+.dep-foto{display:block;aspect-ratio:3/4;border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.dep-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:transform .6s var(--ease)}
+.dep-play{position:absolute;right:-1.55rem;top:50%;width:3.1rem;height:3.1rem;margin-top:-1.55rem;border-radius:50%;background:#F1DDBD;color:var(--marinho);display:grid;place-items:center;box-shadow:0 0 0 6px rgba(8,19,46,.55);transition:transform .3s var(--ease)}
+.dep-play svg{width:1.15rem;height:1.15rem;margin-left:3px}
+.dep-texto{display:flex;flex-direction:column;align-items:flex-start}
+.dep-rot{font-size:.85rem;color:var(--cobre-claro);margin-bottom:.3rem}
+.dep-texto strong{font-family:var(--serif);font-weight:420;font-size:clamp(1.45rem,2vw,1.75rem);line-height:1.08;font-variation-settings:"opsz" 72;color:#fff}
+.dep-barra{display:block;width:34px;height:3px;border-radius:2px;background:var(--cobre-claro);margin:.85rem 0 .6rem;transform-origin:left}
+.dep-dur{font-size:.85rem;color:var(--ceu-claro)}
+.dep-vertical{position:absolute;white-space:nowrap;right:.75rem;top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;font-size:.72rem;letter-spacing:.14em;color:rgba(201,214,234,.62)}
+.dep-item figcaption{text-align:center;font-size:.92rem;color:var(--suave);margin-top:.9rem}
+@media (hover:hover){.dep:hover{transform:translateY(-4px)}.dep:hover .dep-foto img{transform:scale(1.05)}.dep:hover .dep-play{transform:scale(1.08)}}
+.dep:active{transform:scale(.985)}
+.dep:active .dep-play{transform:scale(.92)}
+.visivel .dep-barra{animation:respira-fio 1.4s var(--ease) .5s both}
+.janela-video{padding:0;border:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;overflow:hidden}
+.janela-video::backdrop{background:rgba(8,19,46,.86);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.janela-video[open]{display:grid;place-items:center}
+.janela-caixa{position:relative;height:min(86svh,780px);aspect-ratio:9/16;max-width:92vw;border-radius:20px;overflow:hidden;background:#000;animation:janela .45s var(--ease)}
+.janela-caixa video{width:100%;height:100%;object-fit:contain;background:#000}
+.janela-fechar{position:absolute;top:.7rem;right:.7rem;width:2.9rem;height:2.9rem;border-radius:50%;background:rgba(246,244,239,.94);z-index:2}
+.janela-fechar i{position:absolute;left:50%;top:50%;width:16px;height:1.6px;margin:-.8px 0 0 -8px;background:var(--marinho);transform:rotate(45deg)}
+.janela-fechar i+i{transform:rotate(-45deg)}
+@keyframes janela{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+
+/* Quem sou eu */
+.sobre{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.sobre-grade{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);align-items:center;gap:clamp(2.5rem,6vw,5.5rem);padding-right:max(var(--margem),calc((100vw - var(--largura))/2))}
+.sobre-foto{background:var(--marinho);border-radius:0 28px 28px 0;padding:clamp(2rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem) max(var(--margem),calc((100vw - var(--largura))/2));position:relative}
+.sobre-foto .foto-abre{border-radius:20px;overflow:hidden;aspect-ratio:1/1;background:#000}
+.sobre-foto img{width:100%;height:100%;object-fit:cover}
+.sobre-foto .selo-pequeno{position:absolute;right:-1.6rem;top:clamp(1.2rem,3vw,2.4rem);width:96px;aspect-ratio:1;border-radius:50%;background:var(--algodao);color:var(--marinho);display:grid;place-items:center;box-shadow:0 14px 30px -16px rgba(13,29,65,.5)}
+.sobre-foto .selo-pequeno svg{width:100%;height:100%}
+.sobre-foto .selo-pequeno text{font-family:var(--sans);font-size:9.2px;font-weight:600;letter-spacing:.12em;fill:var(--cobre-escuro)}
+.sobre-foto .selo-pequeno .onda-marca{stroke:var(--marinho)}
+.sobre-foto .selo-pequeno .ponto{fill:var(--cobre)}
+.sobre-texto p{color:var(--suave);margin-top:1.1rem}
+.sobre-texto p:first-of-type{margin-top:1.4rem}
+.assinatura{margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid var(--linha);font-size:.95rem;color:var(--tinta);line-height:1.6}
+.assinatura strong{font-weight:600}
+.botoes{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+
+/* Dúvidas */
+.duvidas{background:var(--algodao)}
+.duvidas-grade{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+.faq{display:flex;flex-direction:column}
+.faq details{border-top:1px solid var(--linha)}
+.faq details:last-child{border-bottom:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1.2rem;padding:1.35rem 0;min-height:44px;font-family:var(--serif);font-weight:400;font-size:clamp(1.12rem,1.6vw,1.3rem);line-height:1.35;color:var(--marinho);font-variation-settings:"opsz" 24}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .mais{position:relative;width:2.2rem;height:2.2rem;border-radius:50%;box-shadow:inset 0 0 0 1px var(--linha);flex:none;transition:transform .4s var(--ease),background .3s}
+.faq summary .mais::before,.faq summary .mais::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;margin:-.75px 0 0 -6px;background:var(--marinho);transition:transform .4s var(--ease)}
+.faq summary .mais::after{transform:rotate(90deg)}
+.faq details[open] summary .mais{transform:rotate(180deg);background:var(--pedra-2)}
+.faq details[open] summary .mais::after{transform:rotate(0)}
+.faq .resposta{padding:0 3rem 1.5rem 0;color:var(--suave)}
+.faq .resposta p+p{margin-top:.8rem}
+.faq details::details-content{block-size:0;overflow:hidden;transition:block-size .42s var(--ease),content-visibility .42s allow-discrete}
+.faq details[open]::details-content{block-size:auto}
+.faq details[open] .resposta{animation:aparece .5s var(--ease)}
+@keyframes aparece{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.caixa-duvida{margin-top:2.2rem;background:var(--branco);border-radius:24px;padding:1.8rem;box-shadow:inset 0 0 0 1px var(--linha)}
+.caixa-duvida h3{font-size:1.3rem;margin-bottom:.5rem}
+.caixa-duvida p{color:var(--suave);font-size:1rem;margin-bottom:1.3rem}
+
+/* Chamada final */
+.final{background:var(--marinho);color:var(--claro-sobre-escuro);overflow:hidden;padding:clamp(5rem,10vw,8rem) 0}
+.final .selo-fundo{position:absolute;right:-6rem;top:50%;width:min(520px,70vw);aspect-ratio:1;transform:translateY(-50%);opacity:.12;color:var(--ceu);pointer-events:none}
+.final .selo-fundo svg{width:100%;height:100%}
+.final .selo-fundo text{font-family:var(--sans);font-size:9.2px;font-weight:600;letter-spacing:.12em;fill:currentColor}
+.final .cabeca{max-width:38rem;position:relative}
+.final h2{font-size:clamp(2.3rem,4.6vw,3.8rem)}
+.final .apoio{font-size:1.12rem}
+.final .botoes{align-items:center;flex-wrap:nowrap}
+.final .ico-redondo{width:3.5rem;height:3.5rem;color:#fff;--fundo-ico:var(--marinho)}
+
+/* Rodapé */
+.rodape{background:var(--noite);color:var(--suave-sobre-escuro);text-align:center;padding:4rem 0 6.5rem}
+.rodape .nome{font-family:var(--serif);font-weight:340;font-size:1.9rem;color:#fff;font-variation-settings:"opsz" 72}
+.rodape .prof{margin-top:.35rem;font-size:.95rem}
+.rodape .agende{display:inline-block;margin-top:1.4rem;color:#fff;font-weight:600;text-decoration:underline;text-decoration-color:var(--cobre-claro);text-decoration-thickness:1.5px;text-underline-offset:6px;min-height:44px;padding:.5rem 0}
+.rodape address{font-style:normal;margin-top:.6rem;font-size:.95rem;line-height:1.6}
+.rodape .redes{display:flex;justify-content:center;gap:.8rem;margin-top:1.6rem}
+.rodape .ico-redondo{color:#fff;--fundo-ico:var(--noite)}
+.rodape hr{border:0;height:1px;background:rgba(255,255,255,.12);max-width:520px;margin:2.2rem auto 1.4rem}
+.rodape small{font-size:.85rem;line-height:1.7}
+.rodape small a{color:#fff;text-underline-offset:3px;display:inline-block;padding:.7rem .2rem}
+
+/* Barra fixa e aviso */
+.barra-fixa{display:none}
+.aviso{position:fixed;left:50%;bottom:calc(1.4rem + env(safe-area-inset-bottom));z-index:80;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--tinta);color:#fff;font-size:.92rem;padding:.75rem 1.2rem;border-radius:999px;box-shadow:0 12px 30px -12px rgba(0,0,0,.4);transition:opacity .25s var(--ease),transform .35s var(--ease);white-space:nowrap}
+.aviso.mostra{opacity:1;transform:translate(-50%,0)}
+
+/* Caixas e etiquetas */
+.js [data-revela] .caixa-anima{clip-path:inset(7% 7% 7% 7% round 24px);transition:clip-path 1s var(--ease),opacity .6s var(--ease),transform .7s var(--ease);transition-delay:calc(.15s + var(--i,0) * .08s)}
+.js [data-revela].visivel .caixa-anima,.js .caixa-anima[data-revela].visivel{clip-path:inset(0 0 0 0 round 24px)}
+.js .caixa-anima[data-revela]{clip-path:inset(7% 7% 7% 7% round 24px);transition:clip-path 1s var(--ease) .1s}
+.js [data-revela] .etiqueta{clip-path:inset(0 100% 0 0 round 999px);transition:clip-path .7s var(--ease) calc(.45s + var(--i,0) * .08s),transform .2s var(--ease)}
+.js [data-revela].visivel .etiqueta{clip-path:inset(0 0 0 0 round 999px)}
+.etiqueta{transition:transform .2s var(--ease)}
+.pilar:active .etiqueta,.tema:active .etiqueta{transform:scale(.94)}
+.cartao-local,.caixa-duvida{transition:transform .3s var(--ease)}
+.cartao-local:active,.caixa-duvida:active{transform:scale(.985)}
+.js .painel-frases{clip-path:inset(0 0 0 100% round 28px 0 0 0);transition:clip-path 1.1s var(--ease) .15s}
+.js .visivel .painel-frases{clip-path:inset(0 0 0 0 round 28px 0 0 0)}
+.lista-objetivos .anel-ico{transition:transform .45s var(--ease),background .4s var(--ease),color .4s var(--ease)}
+.lista-objetivos li.no-centro .anel-ico{background:var(--marinho);color:#fff;transform:scale(1.1)}
+.dep-play::after{content:"";position:absolute;inset:-6px;border-radius:50%;box-shadow:0 0 0 1.5px #F1DDBD;opacity:0;pointer-events:none}
+.dep-item.no-centro .dep-play::after{animation:halo-play 1.2s var(--ease)}
+.dep-item.no-centro .dep-foto img{transform:scale(1.05)}
+.dep-item.no-centro .dep-barra{animation:respira-fio 1.2s var(--ease)}
+@keyframes halo-play{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.7)}}
+.carrossel.dica{animation:dica 1.1s var(--ease)}
+@keyframes dica{0%,100%{transform:none}45%{transform:translateX(-28px)}}
+.selo-anel{transform-box:view-box;transform-origin:60px 60px}
+[data-paralaxe]{will-change:transform}
+
+/* Tablet */
+@media (max-width:1024px){
+  .menu a{padding:.6rem .55rem;font-size:.9rem}
+  .grade-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lista-objetivos{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem}
+  .lista-objetivos li:nth-child(3){padding-left:0;border-left:0}
+  .linha-tempo{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2.6rem}
+  .linha-caixa .trilho{display:none}
+  .grade-3>:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media (max-width:1120px){
+  .grade-dep{grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto}
+}
+@media (max-width:900px){
+  .menu,.cabecalho .btn-cab{display:none}
+  .abre-menu{display:block}
+  .hero-grade{grid-template-columns:minmax(0,1fr);grid-template-areas:"texto" "foto";padding-right:0}
+  .hero-texto{padding-right:var(--margem)}
+  .hero h1{max-width:none}
+  .hero-foto{margin-top:2.6rem;padding-left:12%;width:100%;max-width:640px;justify-self:end}
+  .barra-fixa{display:block;position:fixed;left:0;right:0;bottom:0;z-index:45;padding:.7rem var(--margem) calc(.7rem + env(safe-area-inset-bottom));background:rgba(246,244,239,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 -1px 0 rgba(13,29,65,.08);transform:translateY(110%);transition:transform .45s var(--ease)}
+  .barra-fixa .btn{width:100%;max-width:520px;display:flex;margin:0 auto}
+  .mostra-barra .barra-fixa{transform:none}
+  .menu-aberto .barra-fixa{transform:translateY(110%)}
+  .barra-fixa.sinal .btn{animation:sinal 1.4s var(--ease) .35s}
+  .mostra-barra .aviso{bottom:calc(5.6rem + env(safe-area-inset-bottom))}
+  .rodape{padding-bottom:7.5rem}
+  .foto-arco{min-height:0;max-height:none}
+  .selo{left:calc(12% - 2.4rem)}
+  .antes-grade{grid-template-columns:minmax(0,1fr);padding-left:0}
+  .antes-texto{padding:0 var(--margem) 3rem}
+  .painel-frases{border-radius:28px 28px 0 0;padding:3rem var(--margem)}
+  .local-grade,.duvidas-grade{grid-template-columns:minmax(0,1fr)}
+  .sobre-grade{grid-template-columns:minmax(0,1fr);padding-right:0}
+  .sobre-foto{margin-right:12%;max-width:600px}
+  .consultorio{aspect-ratio:16/9}
+  .sobre-texto{padding:0 var(--margem)}
+}
+
+/* Celular */
+@media (max-width:720px){
+  :root{--topo:68px}
+  .cabeca,.cabeca h2,.cabeca .apoio{text-align:center;margin-left:auto;margin-right:auto}
+  .cabeca .rotulo{display:flex;justify-content:center}
+  .hero .cabeca-hero{text-align:left}
+  .marca-texto small{font-size:.72rem}
+  .hero h1{font-size:clamp(2.45rem,10.5vw,3rem)}
+  .hero .btn{width:100%}
+  .hero-foto{padding-left:9%}
+  .selo{left:calc(9% - 1.6rem);width:104px}
+  .antes-texto,.antes-texto .rotulo{text-align:center}
+  .antes-texto .rotulo{display:flex;justify-content:center}
+  .destaque-frase{text-align:left}
+  .antes-texto .btn,.como .acao .btn,.cartao-local .btn,.caixa-duvida .btn{width:100%}
+  .antes-texto .apoio{text-align:left}
+  /* carrosséis */
+  .carrossel{display:flex;gap:.9rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 calc(var(--margem) * -1);padding:.4rem var(--margem) .6rem;align-items:flex-start;scroll-padding:0 var(--margem)}
+  .carrossel::-webkit-scrollbar{display:none}
+  .grade-3>:last-child:nth-child(odd){grid-column:auto}
+  .consultorio{aspect-ratio:4/3}
+  .carrossel>*{flex:0 0 84%;scroll-snap-align:center;transform:scale(.94);opacity:.85;transition:transform .45s var(--ease),opacity .45s var(--ease)}
+  .carrossel>.centro{transform:scale(1);opacity:1}
+  .carrossel>.centro .etiqueta{animation:pulsa-etiqueta .7s var(--ease)}
+  .carrossel>.centro .anel-ico::after{animation:gira-ponto 1s var(--ease)}
+  .pontos{display:flex;justify-content:center;gap:.25rem;margin-top:1rem}
+  .pontos button{width:44px;height:44px;display:grid;place-items:center}
+  .pontos button::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--linha);transition:transform .3s var(--ease),background .3s}
+  .pontos button[aria-current="true"]::before{background:var(--cobre);transform:scale(1.35)}
+  .lista-objetivos{grid-template-columns:minmax(0,1fr);row-gap:0}
+  .lista-objetivos li{flex-direction:row;align-items:center;padding:1rem 0;border-left:0;border-top:1px solid var(--linha)}
+  .lista-objetivos li:first-child{border-top:0}
+  .objetivos h2{text-align:center}
+  /* linha do tempo vertical */
+  .linha-tempo{grid-template-columns:minmax(0,1fr);row-gap:2.2rem;padding-left:4.4rem}
+  .linha-caixa .trilho{display:block;left:1.6rem;right:auto;top:1.6rem;bottom:1.6rem;width:1px;height:auto}
+  .linha-caixa .trilho i{transform-origin:top;transform:scaleY(var(--prog,0));transition:none}
+  .visivel .linha-caixa .trilho i{transform:scaleY(var(--prog,0))}
+  .num{position:absolute;left:-4.4rem;top:-.2rem;margin:0}
+  .passo.chegou .num{background:var(--cobre);color:#fff;animation:pulso .6s var(--ease)}
+  .passo h3{padding-top:.55rem}
+  .local .cabeca{margin-bottom:1.6rem}
+  .dep{gap:2.2rem;padding-right:2.6rem}
+  .dep-texto strong{font-size:1.4rem}
+  .sobre-foto{margin-right:9%}
+  .sobre-foto .selo-pequeno{width:80px;right:-1.2rem}
+  .sobre-texto h2,.sobre-texto .rotulo{text-align:center;display:block}
+  .sobre-texto .rotulo{display:flex;justify-content:center}
+  .botoes{flex-direction:column}
+  .botoes .btn{width:100%}
+  .final .botoes{flex-direction:row}
+  .final .botoes .btn{flex:1 1 auto;width:auto;padding-left:.9rem;padding-right:.9rem;font-size:.92rem;gap:.45rem;white-space:nowrap}
+  .caixa-duvida{padding:1.5rem 1.3rem}
+  .caixa-duvida .btn{padding-left:1rem;padding-right:1rem;font-size:.95rem;white-space:nowrap}
+  .final .ico-redondo{width:3.5rem;height:3.5rem}
+  .faq .resposta{padding-right:0}
+  .duvidas .cabeca{margin-bottom:1rem}
+}
+@keyframes pulsa-etiqueta{0%{transform:scale(1)}40%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes gira-ponto{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes pulso{0%{transform:scale(1)}40%{transform:scale(1.18)}100%{transform:scale(1)}}
+@keyframes sinal{0%,100%{transform:scale(1)}30%{transform:scale(1.035)}60%{transform:scale(.99)}}
+@media (max-width:380px){
+  .final .botoes .btn{font-size:.9rem;padding-left:.8rem;padding-right:.8rem}
+  .final .botoes .btn svg{width:1.1rem;height:1.1rem}
+  .final .ico-redondo{width:3.25rem;height:3.25rem}
+  .final .botoes{gap:.6rem}
+}
+
+/* Movimento reduzido */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .js .hero .rotulo,.js .hero-sub,.js .hero .btn,.js .destaques li,.js .selo,.js [data-revela] .entra{opacity:1!important;transform:none!important}
+  .js .hero h1,.js .hero .foto-arco,.js [data-revela] h2,.js [data-revela] .foto-abre{clip-path:none!important;transform:none!important}
+  .js .hero .foto-arco img,.js [data-revela] .foto-abre img{transform:none!important}
+  .js .rotulo .fio{transform:none!important}
+  .js [data-revela] .caixa-anima,.js [data-revela] .etiqueta,.js .painel-frases{clip-path:none!important}
+  .selo-anel,[data-paralaxe]{transform:none!important}
+  .linha-caixa .trilho i{transform:none!important}
+  .carrossel>*{transform:none!important;opacity:1!important}
+}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="cabecalho">
+  <div class="caixa">
+    <a class="marca" href="#topo" aria-label="{{NOME}}, voltar ao início">
+      {{LOGO}}
+      <span class="marca-texto"><strong>{{NOME}}</strong><small>{{LINHA_CABECALHO}}</small></span>
+    </a>
+    <nav class="menu" aria-label="Menu principal">
+      <a href="#metodo">Método</a>
+      <a href="#atendimentos">Atendimentos</a>
+      <a href="#local">Local</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-primario btn-cab" data-wa href="#agendar"><span>Agendar consulta</span></a>
+    <button class="abre-menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="painel"><i></i><i></i></button>
+    <span class="progresso" aria-hidden="true"></span>
+  </div>
+</header>
+
+<div class="painel escuro" id="painel" aria-hidden="true">
+  <nav aria-label="Menu do celular">
+    <a href="#metodo">Método</a>
+    <a href="#atendimentos">Atendimentos</a>
+    <a href="#local">Local</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="painel-marca" aria-hidden="true">{{LOGO}}</div>
+  <div class="painel-acoes">
+    <a class="btn btn-claro btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
+    <a class="btn btn-contorno" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener">{{ICO_IG}}<span>Siga no Instagram</span></a>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<section class="hero" id="topo">
+  <div class="hero-grade">
+    <div class="hero-texto">
+      <h1>Sua cabeça não desliga nem quando o dia <em>acaba?</em></h1>
+      <p class="hero-sub">A hipnose clínica atua nos padrões automáticos por trás da ansiedade e abre espaço para você reagir de outro jeito.</p>
+      <a class="btn btn-primario btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
+    </div>
+    <div class="hero-foto">
+      <div class="foto-arco"><div class="paralaxe"><img src="{{FOTO_HERO}}" alt="{{NOME}} de camisa preta, sobre fundo claro, olhando para a câmera" width="1000" height="1040" fetchpriority="high"></div></div>
+      <div class="selo" aria-hidden="true">{{SELO}}</div>
+    </div>
+  </div>
+</section>
+
+<section class="antes" aria-labelledby="t-antes">
+  <div class="antes-grade" data-revela>
+    <div class="antes-texto">
+      <p class="rotulo"><span>Antes de tudo</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-antes">Se a sua rotina anda assim, <em>vale conversar</em></h2>
+      <p class="destaque-frase entra" style="--i:1">Ninguém escolhe viver em alerta. O corpo entra nesse estado aos poucos, e também pode reaprender a descansar.</p>
+      <p class="apoio entra" style="--i:2">Força de vontade costuma não bastar, porque boa parte dessas reações acontece antes de qualquer decisão consciente. É nesse ponto, abaixo do pensamento, que a hipnose clínica trabalha.</p>
+      <a class="btn btn-primario btn-agendar entra" style="--i:3" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
+    </div>
+    <div class="painel-frases escuro">
+      <p class="legenda entra">Coisas que ouço de quem me procura</p>
+      <ul class="frases">
+        <li class="entra" style="--i:1">Abro os olhos de manhã e a lista de preocupações já está rodando.</li>
+        <li class="entra" style="--i:2">Digo sim para tudo e depois me cobro por não dar conta.</li>
+        <li class="entra" style="--i:3">Faz tempo que nada me anima, nem o que eu mais gostava de fazer.</li>
+        <li class="entra" style="--i:4">Toda segunda-feira eu recomeço, e na quarta já desisti.</li>
+        <li class="entra" style="--i:5">Fujo de conversas difíceis com medo de a voz falhar no meio.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="secao metodo" id="metodo" aria-labelledby="t-metodo">
+  <div class="caixa" data-revela>
+    <div class="cabeca">
+      <p class="rotulo"><span>Método</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-metodo">Como a hipnose clínica entra no <em>seu processo</em></h2>
+      <p class="apoio entra">O processo combina três frentes. A ordem e a intensidade mudam de acordo com o que você traz.</p>
+    </div>
+    <div class="grade-3 carrossel" data-carrossel>
+      <article class="pilar entra caixa-anima" style="--i:1">
+        <span class="anel-ico">{{ICO_REPOUSO}}</span>
+        <span class="etiqueta">Hipnose Clínica</span>
+        <h3>O corpo em repouso</h3>
+        <p>Antes de mexer em qualquer coisa, o corpo precisa sair do modo de defesa. O transe cria um estado de calma em que a mente fica mais aberta e menos vigilante.</p>
+      </article>
+      <article class="pilar entra caixa-anima" style="--i:2">
+        <span class="anel-ico">{{ICO_SOLTAR}}</span>
+        <span class="etiqueta">Liberação Emocional</span>
+        <h3>A emoção que encontra saída</h3>
+        <p>O que ficou guardado por anos costuma aparecer como aperto, irritação ou cansaço. A técnica acessa essas emoções e ajuda a soltá-las com segurança, no seu ritmo.</p>
+      </article>
+      <article class="pilar entra caixa-anima" style="--i:3">
+        <span class="anel-ico">{{ICO_PADRAO}}</span>
+        <span class="etiqueta">Reprogramação de Padrões</span>
+        <h3>O padrão reescrito</h3>
+        <p>Reações automáticas foram aprendidas e podem ser reescritas. A sugestão hipnótica e a ressignificação dão ao comportamento novo um lugar para se firmar na rotina.</p>
+      </article>
+    </div>
+    <div class="pontos" aria-label="Escolher cartão"></div>
+  </div>
+</section>
+
+<section class="objetivos" aria-labelledby="t-objetivos">
+  <div class="caixa" data-revela>
+    <h2 id="t-objetivos">Para onde o processo <em>aponta</em></h2>
+    <ul class="lista-objetivos">
+      <li class="entra" style="--i:1"><span class="anel-ico">{{ICO_ONDA}}</span><span>Atuar de forma resolutiva nas crises de ansiedade</span></li>
+      <li class="entra" style="--i:2"><span class="anel-ico">{{ICO_RAIZ}}</span><span>Reconhecer os gatilhos e o que existe por trás deles</span></li>
+      <li class="entra" style="--i:3"><span class="anel-ico">{{ICO_LUA}}</span><span>Voltar a descansar de verdade</span></li>
+      <li class="entra" style="--i:4"><span class="anel-ico">{{ICO_CORACAO}}</span><span>Desenvolver inteligência emocional para lidar com o que vier</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao atendimentos" id="atendimentos" aria-labelledby="t-atend">
+  <div class="caixa" data-revela>
+    <div class="cabeca">
+      <p class="rotulo"><span>Atendimentos</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-atend">Onde concentro o meu <em>trabalho</em></h2>
+    </div>
+    <div class="grade-3 carrossel" data-carrossel>
+      <article class="tema entra caixa-anima" style="--i:1">
+        <span class="etiqueta">Ansiedade</span>
+        <h3>Peito apertado, pensamento acelerado</h3>
+        <p>Crises, preocupação constante, insônia e a sensação de que algo ruim vai acontecer. Trabalhamos a origem dessas reações e formas concretas de atravessar os momentos difíceis.</p>
+      </article>
+      <article class="tema entra caixa-anima" style="--i:2">
+        <span class="etiqueta">Depressão</span>
+        <h3>Os dias sem cor</h3>
+        <p>Desânimo que se arrasta, falta de prazer nas coisas, cansaço que o sono não resolve. A hipnose entra como apoio, sempre junto do acompanhamento médico.</p>
+      </article>
+      <article class="tema entra caixa-anima" style="--i:3">
+        <span class="etiqueta">Mudança comportamental</span>
+        <h3>Hábitos que voltam sempre</h3>
+        <p>Comer por ansiedade, adiar tudo, explodir por pouco, repetir escolhas que machucam. Identificamos o padrão por trás do hábito e construímos um caminho diferente.</p>
+      </article>
+    </div>
+    <div class="pontos" aria-label="Escolher cartão"></div>
+  </div>
+</section>
+
+<section class="secao como" aria-labelledby="t-como">
+  <div class="caixa" data-revela>
+    <div class="cabeca">
+      <p class="rotulo"><span>Como funciona</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-como">Etapas do <em>atendimento</em></h2>
+    </div>
+    <div class="linha-caixa">
+    <span class="trilho" aria-hidden="true"><i></i></span>
+    <ol class="linha-tempo">
+      <li class="passo entra" style="--i:1">
+        <span class="num" aria-hidden="true">1</span>
+        <h3>Consulta de avaliação</h3>
+        <p>Você conta o que está vivendo, eu entendo o seu histórico e explico como a hipnose pode ajudar no seu caso.</p>
+        <p class="nota">Já nesse primeiro encontro aplico uma técnica de liberação emocional, e muitas pessoas contam que saem dele mais leves.</p>
+      </li>
+      <li class="passo entra" style="--i:2">
+        <span class="num" aria-hidden="true">2</span>
+        <h3>Plano</h3>
+        <p>Definimos juntos os focos do trabalho e a frequência das consultas, de acordo com o seu momento.</p>
+      </li>
+      <li class="passo entra" style="--i:3">
+        <span class="num" aria-hidden="true">3</span>
+        <h3>Processo</h3>
+        <p>Nas consultas seguintes, combinamos hipnose clínica, liberação emocional e reprogramação de padrões, com você consciente o tempo todo.</p>
+      </li>
+      <li class="passo entra" style="--i:4">
+        <span class="num" aria-hidden="true">4</span>
+        <h3>Acompanhamento</h3>
+        <p>Revisamos o que mudou, ajustamos o rumo e espaçamos os encontros conforme você ganha autonomia.</p>
+      </li>
+    </ol>
+    </div>
+    <div class="acao entra" style="--i:5"><a class="btn btn-primario btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a></div>
+  </div>
+</section>
+
+<section class="secao local" id="local" aria-labelledby="t-local">
+  <div class="caixa">
+    <div class="cabeca" data-revela>
+      <p class="rotulo"><span>Local</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-local">Atendimento em {{CIDADE}} e <em>online</em></h2>
+      <p class="apoio entra">O consultório fica em {{CIDADE_CURTA}}. A consulta online segue a mesma estrutura da presencial e pode ser feita de qualquer cidade.</p>
+    </div>
+    <div class="local-grade">
+      <div data-revela>{{BLOCO_CONSULTORIO}}</div>
+      <div class="cartoes-local" data-revela>
+        <div class="cartao-local entra caixa-anima" style="--i:1">
+          <h3><span class="anel-ico">{{ICO_PIN}}</span>Consultório</h3>
+          {{BLOCO_ENDERECO}}
+        </div>
+        <div class="cartao-local cartao-online escuro entra caixa-anima" style="--i:2">
+          <h3><span class="anel-ico">{{ICO_TELA}}</span>Consulta online</h3>
+          <p>Por videochamada, de onde você estiver. Você só precisa de:</p>
+          <ul>
+            <li>{{ICO_CHECK}}Um lugar tranquilo e reservado</li>
+            <li>{{ICO_CHECK}}Internet estável</li>
+            <li>{{ICO_CHECK}}Fones de ouvido</li>
+          </ul>
+          <a class="btn btn-claro btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Agendar consulta</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{BLOCO_DEPOIMENTOS}}
+
+<section class="sobre" id="sobre" aria-labelledby="t-sobre">
+  <div class="sobre-grade">
+    <div class="sobre-foto escuro" data-revela>
+      <div class="foto-abre" data-paralaxe="-0.05"><img src="{{FOTO_SOBRE}}" alt="{{NOME}} segurando um modelo de cérebro, sobre fundo escuro" width="800" height="800" loading="lazy"></div>
+      <div class="selo-pequeno" aria-hidden="true">{{SELO}}</div>
+    </div>
+    <div class="sobre-texto" data-revela>
+      <p class="rotulo"><span>Quem sou eu</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-sobre">Cláudio <em>Torres</em></h2>
+      <p class="entra" style="--i:1">Sou hipnoterapeuta clínico, formado como Hipnoterapeuta Master pela Universidade Brasileira de Hipnose, e dedico a maior parte do meu trabalho a quem convive com ansiedade.</p>
+      <p class="entra" style="--i:2">Uso a hipnose clínica para ajudar cada pessoa a reconhecer os padrões inconscientes que conduzem suas reações, desenvolver inteligência emocional e mudar comportamentos que já não fazem sentido.</p>
+      <p class="entra" style="--i:3">Também me interessa o desenvolvimento humano de forma mais ampla: autoconhecimento, equilíbrio e uma relação mais tranquila com as próprias emoções. Atendo em {{CIDADE}} e online.</p>
+      <p class="assinatura entra" style="--i:4"><strong>{{NOME}}</strong><br>{{PROFISSAO}} | Especialista em ansiedade</p>
+      <div class="botoes entra" style="--i:5">
+        <a class="btn btn-primario btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Agendar minha consulta</span></a>
+        <a class="btn btn-contorno" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener">{{ICO_IG}}<span>Siga no Instagram</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao duvidas" id="duvidas" aria-labelledby="t-duvidas">
+  <div class="caixa duvidas-grade">
+    <div data-revela>
+      <div class="cabeca">
+        <p class="rotulo"><span>Dúvidas</span><i class="fio" aria-hidden="true"></i></p>
+        <h2 id="t-duvidas">Perguntas que sempre <em>aparecem</em></h2>
+      </div>
+    </div>
+    <div>
+      <div class="faq">
+        <details>
+          <summary>Vou perder o controle durante a hipnose?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>Não. Na hipnose clínica você fica consciente o tempo todo, ouve a minha voz, lembra do que aconteceu e pode interromper quando quiser. Ninguém faz nada contra a própria vontade em transe. O estado se parece com a concentração profunda de quando a gente se perde num livro ou num filme.</p></div>
+        </details>
+        <details>
+          <summary>Como funciona a liberação emocional na prática?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>É uma técnica conduzida em estado de relaxamento. Com a sua permissão, acessamos uma emoção que ficou presa, como medo, raiva ou tristeza, e ajudamos o corpo a soltá-la com segurança. Você participa o tempo todo, e o ritmo é sempre o seu.</p></div>
+        </details>
+        <details>
+          <summary>A hipnose é reconhecida?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>Sim. A hipnoterapia faz parte das Práticas Integrativas e Complementares do SUS desde 2018, e os conselhos federais de medicina, psicologia e odontologia reconhecem a hipnose como recurso para os seus profissionais.</p><p>Hipnoterapeuta não é uma profissão regulamentada por conselho. A minha formação é de Hipnoterapeuta Master pela Universidade Brasileira de Hipnose.</p></div>
+        </details>
+        <details>
+          <summary>Posso fazer todo o processo online?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>Pode. A consulta online segue a mesma estrutura da presencial, e a hipnose se adapta bem à videochamada, porque o trabalho acontece pela voz e pela sua atenção. Basta um lugar tranquilo, internet estável e fones de ouvido.</p></div>
+        </details>
+        <details>
+          <summary>E se o meu caso não estiver entre os temas do site?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>Me conte pelo WhatsApp. Se a hipnose clínica fizer sentido para o que você está vivendo, combinamos a avaliação. Se outro profissional for o melhor caminho, eu indico.</p><p>Em caso de crise ou de pensamentos de se machucar, procure ajuda imediata: CVV pelo 188 (ligação gratuita, 24 horas) ou SAMU pelo 192.</p></div>
+        </details>
+        <details>
+          <summary>Quantas consultas são necessárias?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>Depende de cada pessoa e do que ela traz. Por isso o número de consultas é conversado na avaliação e revisto ao longo do processo. Cada pessoa tem o seu ritmo, e não existe prazo fixo para perceber mudanças.</p><p>A hipnoterapia é complementar: não substitui acompanhamento médico, psiquiátrico ou psicológico, e nenhuma medicação deve ser interrompida sem orientação de quem a prescreveu.</p></div>
+        </details>
+      </div>
+      <div class="caixa-duvida caixa-anima" data-revela>
+        <h3>Ficou alguma pergunta sem resposta?</h3>
+        <p>Mande a sua dúvida pelo WhatsApp e eu respondo pessoalmente.</p>
+        <a class="btn btn-contorno" data-wa="duvida" href="#agendar">{{ICO_WA}}<span>Tirar dúvida pelo WhatsApp</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final escuro" id="agendar" aria-labelledby="t-final">
+  <div class="selo-fundo" aria-hidden="true">{{SELO_FUNDO}}</div>
+  <div class="caixa" data-revela>
+    <div class="cabeca">
+      <p class="rotulo"><span>Primeira consulta</span><i class="fio" aria-hidden="true"></i></p>
+      <h2 id="t-final">Vamos começar com uma <em>boa conversa?</em></h2>
+      <p class="apoio entra" style="--i:1">Na consulta de avaliação, você fala no seu ritmo, sem julgamento e sem pressa, tira as dúvidas sobre a hipnose e sai sabendo qual pode ser o próximo passo. Para marcar, é só clicar abaixo.</p>
+      <div class="botoes entra" style="--i:2">
+        <a class="btn btn-claro btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape escuro">
+  <div class="caixa">
+    <p class="nome">{{NOME}}</p>
+    <p class="prof">{{PROFISSAO}} | Especialista em ansiedade</p>
+    <a class="agende" data-wa href="#agendar">Agende sua consulta de avaliação</a>
+    <address>{{ENDERECO_RODAPE}}<br>Presencial e online.</address>
+    <div class="redes">
+      <a class="ico-redondo" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener" aria-label="Instagram">{{ICO_IG}}</a>
+      <a class="ico-redondo" data-wa href="#agendar" aria-label="WhatsApp">{{ICO_WA}}</a>
+      <a class="ico-redondo" href="{{GOOGLE_NEGOCIO}}" target="_blank" rel="noopener" aria-label="{{GOOGLE_LABEL}}">{{ICO_GOOGLE}}</a>
+    </div>
+    <hr>
+    <small>© <span data-ano>2026</span> {{NOME}}. Todos os direitos reservados. <a href="#topo">Voltar ao topo</a></small>
+  </div>
+</footer>
+
+<div class="barra-fixa" aria-hidden="true">
+  <a class="btn btn-primario btn-agendar" data-wa href="#agendar" tabindex="-1">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
+</div>
+<div class="aviso" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var WHATSAPP = "{{WHATSAPP}}";
+  var NOME_CURTO = "{{PRIMEIRO_NOME}}";
+  var MSG_AGENDAR = "Olá, " + NOME_CURTO + "! Vim pelo site e gostaria de agendar uma consulta de avaliação.";
+  var MSG_DUVIDA = "Olá, " + NOME_CURTO + "! Vim pelo site e tenho uma dúvida sobre a hipnoterapia.";
+
+  var raiz = document.documentElement;
+  var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var celular = window.matchMedia("(max-width: 720px)");
+  var compacto = window.matchMedia("(max-width: 900px)");
+  raiz.classList.add("js");
+
+  // Links do WhatsApp
+  document.querySelectorAll("[data-wa]").forEach(function(a){
+    var msg = a.getAttribute("data-wa") === "duvida" ? MSG_DUVIDA : MSG_AGENDAR;
+    a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);
+    a.target = "_blank"; a.rel = "noopener";
+  });
+
+  // Aviso curto
+  var aviso = document.querySelector(".aviso"), tAviso;
+  function avisar(txt){
+    aviso.textContent = txt; aviso.classList.add("mostra");
+    clearTimeout(tAviso); tAviso = setTimeout(function(){ aviso.classList.remove("mostra"); }, 2600);
+  }
+  document.addEventListener("click", function(e){
+    var a = e.target.closest("[data-wa],[data-ig]"); if(!a) return;
+    avisar(a.hasAttribute("data-ig") ? "Abrindo o Instagram de " + NOME_CURTO + "…" : "Abrindo o WhatsApp de " + NOME_CURTO + "…");
+  });
+
+  // Ano automático
+  var ano = document.querySelector("[data-ano]"); if(ano) ano.textContent = new Date().getFullYear();
+
+  // Camadas de efeito dos botões (brilho e onda por dentro, halo por fora)
+  document.querySelectorAll(".btn").forEach(function(b){
+    var e = document.createElement("span"); e.className = "efeitos"; e.setAttribute("aria-hidden", "true");
+    var h = document.createElement("span"); h.className = "halo"; h.setAttribute("aria-hidden", "true");
+    b.insertBefore(h, b.firstChild); b.insertBefore(e, b.firstChild);
+  });
+  function repetir(el, classe){ el.classList.remove(classe); void el.offsetWidth; el.classList.add(classe); }
+
+  // Onda a partir do toque
+  document.addEventListener("pointerdown", function(e){
+    if(reduz) return;
+    var el = e.target.closest(".btn,.ico-redondo"); if(!el) return;
+    var r = el.getBoundingClientRect(), s = document.createElement("span");
+    s.className = "onda";
+    s.style.left = (e.clientX - r.left) + "px"; s.style.top = (e.clientY - r.top) + "px";
+    s.style.setProperty("--escala", Math.ceil(Math.hypot(r.width, r.height) / 6));
+    (el.querySelector(".efeitos") || el).appendChild(s);
+    s.addEventListener("animationend", function(){ s.remove(); });
+  });
+
+  // Menu do celular
+  var botaoMenu = document.querySelector(".abre-menu"), painel = document.getElementById("painel");
+  function menu(abrir){
+    raiz.classList.toggle("menu-aberto", abrir);
+    botaoMenu.setAttribute("aria-expanded", abrir ? "true" : "false");
+    botaoMenu.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu");
+    painel.setAttribute("aria-hidden", abrir ? "false" : "true");
+    if(abrir){ raiz.classList.remove("oculto"); setTimeout(function(){ var l = painel.querySelector("a"); if(l) l.focus({preventScroll:true}); }, 350); }
+  }
+  botaoMenu.addEventListener("click", function(){ menu(!raiz.classList.contains("menu-aberto")); });
+  painel.addEventListener("click", function(e){ if(e.target.closest("a")) menu(false); });
+  document.addEventListener("keydown", function(e){
+    if(!raiz.classList.contains("menu-aberto")) return;
+    if(e.key === "Escape"){ menu(false); botaoMenu.focus(); return; }
+    if(e.key === "Tab"){
+      var f = [botaoMenu].concat(Array.prototype.slice.call(painel.querySelectorAll("a")));
+      var i = f.indexOf(document.activeElement);
+      if(e.shiftKey && i <= 0){ e.preventDefault(); f[f.length - 1].focus(); }
+      else if(!e.shiftKey && (i === f.length - 1 || i === -1)){ e.preventDefault(); f[0].focus(); }
+    }
+  });
+  compacto.addEventListener("change", function(){ if(!compacto.matches) menu(false); });
+
+  // Entrada da Hero
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){ raiz.classList.add("carregado"); }); });
+
+  // Revelações ao rolar
+  var io = new IntersectionObserver(function(ents){
+    ents.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add("visivel"); io.unobserve(en.target); } });
+  }, {threshold:0.12, rootMargin:"0px 0px -8% 0px"});
+  document.querySelectorAll("[data-revela]").forEach(function(el){ if(reduz) el.classList.add("visivel"); else io.observe(el); });
+
+  // Brilho único nos botões de agendar
+  var ioBrilho = new IntersectionObserver(function(ents){
+    ents.forEach(function(en){
+      if(en.isIntersecting){
+        var b = en.target; ioBrilho.unobserve(b);
+        setTimeout(function(){ b.classList.add("brilha"); }, b.closest(".hero") ? 1400 : 500);
+      }
+    });
+  }, {threshold:0.9});
+  if(!reduz) document.querySelectorAll(".btn-agendar").forEach(function(b){ if(!b.closest(".barra-fixa,.painel")) ioBrilho.observe(b); });
+  // Instagram: o obturador fecha e abre uma vez quando o botão aparece
+  var ioIg = new IntersectionObserver(function(ents){
+    ents.forEach(function(en){ if(en.isIntersecting){ ioIg.unobserve(en.target); setTimeout(function(){ en.target.classList.add("clique"); setTimeout(function(){ en.target.classList.remove("clique"); }, 800); }, 400); } });
+  }, {threshold:0.9});
+  if(!reduz) document.querySelectorAll("[data-ig]").forEach(function(b){ if(!b.closest(".painel")) ioIg.observe(b); });
+
+  // Cabeçalho, barra de leitura, paralaxe e linha do tempo
+  var progresso = document.querySelector(".progresso");
+  var fotoParalaxe = document.querySelector(".foto-arco .paralaxe");
+  var hero = document.querySelector(".hero");
+  var linha = document.querySelector(".linha-tempo");
+  var linhaCaixa = document.querySelector(".linha-caixa");
+  var passos = linha ? linha.querySelectorAll(".passo") : [];
+  var ultimoY = window.scrollY, pedido = false;
+  var aneis = document.querySelectorAll(".selo-anel");
+  var paralaxes = document.querySelectorAll("[data-paralaxe]");
+  function quadro(){
+    pedido = false;
+    var y = window.scrollY, vh = window.innerHeight;
+    var total = document.documentElement.scrollHeight - vh;
+    progresso.style.transform = "scaleX(" + (total > 0 ? Math.min(1, y / total) : 0) + ")";
+    raiz.classList.toggle("rolado", y > 8);
+    if(compacto.matches && !raiz.classList.contains("menu-aberto")){
+      if(y > ultimoY + 6 && y > 140) raiz.classList.add("oculto");
+      else if(y < ultimoY - 6 || y < 140) raiz.classList.remove("oculto");
+    } else raiz.classList.remove("oculto");
+    ultimoY = y;
+    if(reduz) return;
+    if(celular.matches && fotoParalaxe && y < hero.offsetHeight + 200){
+      fotoParalaxe.style.transform = "translate3d(0," + (y * 0.07).toFixed(1) + "px,0)";
+    } else if(fotoParalaxe){ fotoParalaxe.style.transform = ""; }
+    aneis.forEach(function(g){
+      var r = g.ownerSVGElement.getBoundingClientRect();
+      if(r.bottom < -50 || r.top > vh + 50) return;
+      g.style.transform = "rotate(" + ((vh - r.top) * 0.14).toFixed(1) + "deg)";
+    });
+    paralaxes.forEach(function(el){
+      var r = el.parentNode.getBoundingClientRect();
+      if(r.bottom < -100 || r.top > vh + 100) return;
+      var f = parseFloat(el.getAttribute("data-paralaxe")) * (celular.matches ? 1 : .6);
+      el.style.transform = "translate3d(0," + ((r.top + r.height / 2 - vh / 2) * f).toFixed(1) + "px,0)";
+    });
+    if(celular.matches && linha){
+      var r = linha.getBoundingClientRect();
+      var alvo = vh * 0.6;
+      var p = Math.max(0, Math.min(1, (alvo - r.top) / r.height));
+      linhaCaixa.style.setProperty("--prog", p.toFixed(3));
+      var nivel = r.top + p * r.height;
+      passos.forEach(function(ps){
+        var n = ps.querySelector(".num").getBoundingClientRect();
+        if(n.top + n.height / 2 <= nivel + 2) ps.classList.add("chegou");
+      });
+    }
+  }
+  function agendar(){ if(!pedido){ pedido = true; requestAnimationFrame(quadro); } }
+  window.addEventListener("scroll", agendar, {passive:true});
+  window.addEventListener("resize", agendar);
+  quadro();
+  if(reduz && linha){ linhaCaixa.style.setProperty("--prog", 1); passos.forEach(function(p){ p.classList.add("chegou"); }); }
+
+  // Selo pausa fora da Hero
+  new IntersectionObserver(function(ents){ raiz.classList.toggle("hero-fora", !ents[0].isIntersecting); }).observe(hero);
+
+  // Barra fixa de agendar
+  var barra = document.querySelector(".barra-fixa"), final = document.getElementById("agendar");
+  var heroVisivel = true, finalVisivel = false, jaMostrou = false;
+  function atualizaBarra(){
+    var mostrar = !heroVisivel && !finalVisivel;
+    raiz.classList.toggle("mostra-barra", mostrar);
+    if(mostrar && !jaMostrou && !reduz){ jaMostrou = true; barra.classList.add("sinal"); }
+    if(mostrar && !raiz.classList.contains("mostra-barra-antes") && !reduz){ repetir(barra.querySelector(".btn"), "respira"); }
+    raiz.classList.toggle("mostra-barra-antes", mostrar);
+  }
+  new IntersectionObserver(function(e){ heroVisivel = e[0].isIntersecting || e[0].boundingClientRect.top > 0; atualizaBarra(); }).observe(hero.querySelector(".hero-texto .btn"));
+  new IntersectionObserver(function(e){ finalVisivel = e[0].isIntersecting || e[0].boundingClientRect.top < 0; atualizaBarra(); }, {threshold:[0,0.15]}).observe(final);
+
+  // Menu marca a seção na tela
+  var linksMenu = document.querySelectorAll(".menu a, .painel nav a");
+  var ioMenu = new IntersectionObserver(function(ents){
+    ents.forEach(function(en){
+      if(en.isIntersecting){
+        var id = en.target.id;
+        linksMenu.forEach(function(l){ l.classList.toggle("ativo", l.getAttribute("href") === "#" + id); });
+      }
+    });
+  }, {rootMargin:"-45% 0px -50% 0px"});
+  ["metodo","atendimentos","local","sobre","duvidas"].forEach(function(id){ var s = document.getElementById(id); if(s) ioMenu.observe(s); });
+  new IntersectionObserver(function(e){ if(e[0].isIntersecting) linksMenu.forEach(function(l){ l.classList.remove("ativo"); }); }, {rootMargin:"-45% 0px -50% 0px"}).observe(hero);
+
+  // Frase no meio da tela (celular)
+  var ioFrase = new IntersectionObserver(function(ents){
+    ents.forEach(function(en){ en.target.classList.toggle("no-centro", en.isIntersecting && celular.matches); });
+  }, {rootMargin:"-44% 0px -44% 0px"});
+  document.querySelectorAll(".frases li, .lista-objetivos li, .dep-item").forEach(function(li){ ioFrase.observe(li); });
+
+  // Carrosséis
+  document.querySelectorAll("[data-carrossel]").forEach(function(trilha){
+    var itens = Array.prototype.slice.call(trilha.children);
+    var pontos = trilha.parentNode.querySelector(".pontos");
+    if(itens.length < 2){ if(pontos) pontos.remove(); return; }
+    var botoes = [];
+    if(pontos){
+      itens.forEach(function(it, i){
+        var b = document.createElement("button");
+        b.type = "button"; b.setAttribute("aria-label", "Ir para o cartão " + (i + 1));
+        b.addEventListener("click", function(){
+          trilha.scrollTo({left: it.offsetLeft - (trilha.clientWidth - it.offsetWidth) / 2, behavior: reduz ? "auto" : "smooth"});
+        });
+        pontos.appendChild(b); botoes.push(b);
+      });
+    }
+    var atual = -1, rq = false;
+    function centro(){
+      rq = false;
+      if(!celular.matches){
+        itens.forEach(function(it){ it.classList.remove("centro"); });
+        trilha.style.height = ""; atual = -1; return;
+      }
+      var meio = trilha.scrollLeft + trilha.clientWidth / 2, melhor = 0, dist = Infinity;
+      itens.forEach(function(it, i){
+        var d = Math.abs(it.offsetLeft + it.offsetWidth / 2 - meio);
+        if(d < dist){ dist = d; melhor = i; }
+      });
+      if(melhor !== atual){
+        atual = melhor;
+        itens.forEach(function(it, i){ it.classList.toggle("centro", i === melhor); });
+        botoes.forEach(function(b, i){ b.setAttribute("aria-current", i === melhor ? "true" : "false"); });
+      }
+      var cs = getComputedStyle(trilha);
+      trilha.style.height = (itens[melhor].offsetHeight + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom)) + "px";
+    }
+    function pedir(){ if(!rq){ rq = true; requestAnimationFrame(centro); } }
+    // Dica de deslizar: no celular, a trilha anda um pouco para o lado e volta, uma vez
+    if(!reduz){
+      var ioDica = new IntersectionObserver(function(ents){
+        if(!ents[0].isIntersecting) return;
+        ioDica.disconnect();
+        setTimeout(function(){ if(celular.matches && trilha.scrollLeft < 4){ trilha.classList.add("dica"); trilha.addEventListener("animationend", function(){ trilha.classList.remove("dica"); }, {once:true}); } }, 1300);
+      }, {threshold:0.6});
+      ioDica.observe(trilha);
+    }
+    trilha.addEventListener("scroll", pedir, {passive:true});
+    window.addEventListener("resize", pedir);
+    celular.addEventListener("change", pedir);
+    if(document.fonts && document.fonts.ready) document.fonts.ready.then(pedir);
+    window.addEventListener("load", pedir);
+    centro();
+  });
+
+  // Vídeos dos depoimentos (abrem numa janela)
+  var janela = document.querySelector(".janela-video");
+  if(janela){
+    var jv = janela.querySelector("video"), origem = null;
+    function fecharJanela(){ jv.pause(); jv.removeAttribute("src"); jv.load(); if(janela.open) janela.close(); }
+    document.querySelectorAll(".dep[data-video]").forEach(function(c){
+      c.addEventListener("click", function(){
+        origem = c; jv.src = c.getAttribute("data-video");
+        if(typeof janela.showModal === "function") janela.showModal(); else janela.setAttribute("open", "");
+        var p = jv.play(); if(p && p.catch) p.catch(function(){});
+      });
+    });
+    janela.querySelector(".janela-fechar").addEventListener("click", fecharJanela);
+    janela.addEventListener("click", function(e){ if(e.target === janela) fecharJanela(); });
+    janela.addEventListener("close", function(){ jv.pause(); if(origem) origem.focus(); });
+    jv.addEventListener("error", function(){ if(jv.getAttribute("src")){ fecharJanela(); avisar("Não foi possível carregar o vídeo agora."); } });
+  }
+})();
+</script>
+</body>
+</html>
