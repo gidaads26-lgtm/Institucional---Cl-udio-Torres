@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{TITULO_SEO}}</title>
-<meta name="claude:search" content="Site institucional de uma página de um hipnoterapeuta clínico especialista em ansiedade. A pessoa conhece o método, os temas atendidos, as etapas do atendimento, assiste a depoimentos em vídeo, lê as dúvidas frequentes e agenda a consulta pelo WhatsApp. Visual editorial claro com azul-marinho, títulos com serifa e itálico cobre e um selo redondo. Landing page de terapeuta.">
+<meta name="claude:search" content="Site institucional de uma página de um hipnoterapeuta clínico com foco em ansiedade. A pessoa conhece o método, os temas atendidos, as etapas do atendimento, assiste a depoimentos em vídeo, lê as dúvidas frequentes e agenda a consulta pelo WhatsApp. Visual editorial claro com azul-marinho, títulos com serifa e itálico cobre e um selo redondo. Landing page de terapeuta.">
 <meta name="description" content="{{DESCRICAO}}">
 <link rel="canonical" href="{{DOMINIO}}/">
 <meta name="theme-color" content="#0D1D41">
@@ -449,6 +449,16 @@ p{margin:0}
 .aviso{position:fixed;left:50%;bottom:calc(1.4rem + env(safe-area-inset-bottom));z-index:80;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--tinta);color:#fff;font-size:.92rem;padding:.75rem 1.2rem;border-radius:999px;box-shadow:0 12px 30px -12px rgba(0,0,0,.4);transition:opacity .25s var(--ease),transform .35s var(--ease);white-space:nowrap}
 .aviso.mostra{opacity:1;transform:translate(-50%,0)}
 
+/* Valor, horário e formação */
+.valor{display:inline-block;margin:0 0 .6rem;font-size:.85rem;font-weight:600;color:var(--marinho);background:var(--pedra-2);border-radius:999px;padding:.28rem .8rem}
+.final-info{margin-top:1.1rem;font-size:.95rem;color:var(--suave-sobre-escuro)}
+.cartao-local .horario{margin-top:.5rem}
+.cartao-local .horario strong{color:var(--tinta);font-weight:600}
+.formacao{margin-top:1.6rem}
+.formacao>p{margin:0 0 .7rem!important;font-size:.82rem;font-weight:600;letter-spacing:.04em;color:var(--cobre-escuro)}
+.formacao ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.formacao li{font-size:.88rem;line-height:1.3;color:var(--marinho);background:var(--pedra-2);border-radius:999px;padding:.45rem .9rem}
+
 /* Caixas e etiquetas */
 .js [data-revela] .caixa-anima{clip-path:inset(7% 7% 7% 7% round 24px);transition:clip-path 1s var(--ease),opacity .6s var(--ease),transform .7s var(--ease);transition-delay:calc(.15s + var(--i,0) * .08s)}
 .js [data-revela].visivel .caixa-anima,.js .caixa-anima[data-revela].visivel{clip-path:inset(0 0 0 0 round 24px)}
@@ -653,7 +663,7 @@ p{margin:0}
   <div class="antes-grade" data-revela>
     <div class="antes-texto">
       <p class="rotulo"><span>Antes de tudo</span><i class="fio" aria-hidden="true"></i></p>
-      <h2 id="t-antes">Se a sua rotina anda assim, <em>vale conversar</em></h2>
+      <h2 id="t-antes">Você cuidou de todos. Agora é a sua <em>vez</em></h2>
       <p class="destaque-frase entra" style="--i:1">Ninguém escolhe viver em alerta. O corpo entra nesse estado aos poucos, e também pode reaprender a descansar.</p>
       <p class="apoio entra" style="--i:2">Força de vontade costuma não bastar, porque boa parte dessas reações acontece antes de qualquer decisão consciente. É nesse ponto, abaixo do pensamento, que a hipnose clínica trabalha.</p>
       <a class="btn btn-primario btn-agendar entra" style="--i:3" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
@@ -695,7 +705,7 @@ p{margin:0}
         <span class="anel-ico">{{ICO_PADRAO}}</span>
         <span class="etiqueta">Reprogramação de Padrões</span>
         <h3>O padrão reescrito</h3>
-        <p>Reações automáticas foram aprendidas e podem ser reescritas. A sugestão hipnótica e a ressignificação dão ao comportamento novo um lugar para se firmar na rotina.</p>
+        <p>Reações automáticas foram aprendidas e podem ser reescritas. A sugestão hipnótica, a ressignificação e recursos da programação neurolinguística dão ao comportamento novo um lugar para se firmar na rotina.</p>
       </article>
     </div>
     <div class="pontos" aria-label="Escolher cartão"></div>
@@ -753,6 +763,7 @@ p{margin:0}
       <li class="passo entra" style="--i:1">
         <span class="num" aria-hidden="true">1</span>
         <h3>Consulta de avaliação</h3>
+        <span class="valor">Valor: {{PRECO}}</span>
         <p>Você conta o que está vivendo, eu entendo o seu histórico e explico como a hipnose pode ajudar no seu caso.</p>
         <p class="nota">Já nesse primeiro encontro aplico uma técnica de liberação emocional, e muitas pessoas contam que saem dele mais leves.</p>
       </li>
@@ -782,7 +793,7 @@ p{margin:0}
     <div class="cabeca" data-revela>
       <p class="rotulo"><span>Local</span><i class="fio" aria-hidden="true"></i></p>
       <h2 id="t-local">Atendimento em {{CIDADE}} e <em>online</em></h2>
-      <p class="apoio entra">O consultório fica em {{CIDADE_CURTA}}. A consulta online segue a mesma estrutura da presencial e pode ser feita de qualquer cidade.</p>
+      <p class="apoio entra">O atendimento é presencial, no consultório em {{CIDADE_CURTA}}. Para quem mora em outra cidade ou não consegue vir até o consultório, a consulta acontece online, com a mesma estrutura.</p>
     </div>
     <div class="local-grade">
       <div data-revela>{{BLOCO_CONSULTORIO}}</div>
@@ -793,7 +804,7 @@ p{margin:0}
         </div>
         <div class="cartao-local cartao-online escuro entra caixa-anima" style="--i:2">
           <h3><span class="anel-ico">{{ICO_TELA}}</span>Consulta online</h3>
-          <p>Por videochamada, de onde você estiver. Você só precisa de:</p>
+          <p>Para quem mora fora de {{CIDADE_CURTA}} ou tem algum impedimento para vir ao consultório. Por videochamada, você só precisa de:</p>
           <ul>
             <li>{{ICO_CHECK}}Um lugar tranquilo e reservado</li>
             <li>{{ICO_CHECK}}Internet estável</li>
@@ -817,11 +828,21 @@ p{margin:0}
     <div class="sobre-texto" data-revela>
       <p class="rotulo"><span>Quem sou eu</span><i class="fio" aria-hidden="true"></i></p>
       <h2 id="t-sobre">Cláudio <em>Torres</em></h2>
-      <p class="entra" style="--i:1">Sou hipnoterapeuta clínico, formado como Hipnoterapeuta Master pela Universidade Brasileira de Hipnose, e dedico a maior parte do meu trabalho a quem convive com ansiedade.</p>
-      <p class="entra" style="--i:2">Uso a hipnose clínica para ajudar cada pessoa a reconhecer os padrões inconscientes que conduzem suas reações, desenvolver inteligência emocional e mudar comportamentos que já não fazem sentido.</p>
-      <p class="entra" style="--i:3">Também me interessa o desenvolvimento humano de forma mais ampla: autoconhecimento, equilíbrio e uma relação mais tranquila com as próprias emoções. Atendo em {{CIDADE}} e online.</p>
-      <p class="assinatura entra" style="--i:4"><strong>{{NOME}}</strong><br>{{PROFISSAO}} | Especialista em ansiedade</p>
-      <div class="botoes entra" style="--i:5">
+      <p class="entra" style="--i:1">Sou Cláudio Torres, hipnoterapeuta em {{CIDADE}}, com atendimento presencial e online.</p>
+      <p class="entra" style="--i:2">Minha trajetória não começou no consultório. Antes, passei por anos de trabalho com pessoas: liderança de equipes, gestão, orientação de famílias e prevenção. Também vivi, na própria pele, períodos difíceis, inclusive uma falência, a responsabilidade de criar três filhos e um tratamento de saúde que terminou em transplante. Foi atravessando essas fases que aprendi, na prática, o peso que a ansiedade e o sofrimento emocional colocam sobre uma vida, e o valor de ter alguém ao lado para reorganizar o caminho.</p>
+      <p class="entra" style="--i:3">Hoje, com formação em hipnose e hipnoterapia (Hipnoterapeuta Master pela Universidade Brasileira de Hipnose), programação neurolinguística, coaching e constelações sistêmicas, atendo principalmente pessoas a partir dos 40 anos que cuidaram de todos por muito tempo e agora precisam cuidar de si. Meu trabalho une hipnoterapia e desenvolvimento humano: acolher o que você está vivendo, compreender a raiz do sofrimento e construir, passo a passo, mais autonomia, confiança e equilíbrio emocional.</p>
+      <p class="entra" style="--i:4">Não prometo milagres nem resultados garantidos. O que ofereço é escuta, respeito pela sua história e um processo sério, no seu ritmo. Se você sente que chegou a sua vez de se cuidar, comece por uma conversa.</p>
+      <div class="formacao entra" style="--i:5">
+        <p>Formação</p>
+        <ul>
+          <li>Hipnoterapeuta Master, Universidade Brasileira de Hipnose</li>
+          <li>Programação neurolinguística</li>
+          <li>Coaching</li>
+          <li>Constelações sistêmicas</li>
+        </ul>
+      </div>
+      <p class="assinatura entra" style="--i:5"><strong>{{NOME}}</strong><br>{{PROFISSAO}} | Atendimento com foco em ansiedade</p>
+      <div class="botoes entra" style="--i:6">
         <a class="btn btn-primario btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Agendar minha consulta</span></a>
         <a class="btn btn-contorno" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener">{{ICO_IG}}<span>Siga no Instagram</span></a>
       </div>
@@ -849,15 +870,19 @@ p{margin:0}
         </details>
         <details>
           <summary>A hipnose é reconhecida?<span class="mais" aria-hidden="true"></span></summary>
-          <div class="resposta"><p>Sim. A hipnoterapia faz parte das Práticas Integrativas e Complementares do SUS desde 2018, e os conselhos federais de medicina, psicologia e odontologia reconhecem a hipnose como recurso para os seus profissionais.</p><p>Hipnoterapeuta não é uma profissão regulamentada por conselho. A minha formação é de Hipnoterapeuta Master pela Universidade Brasileira de Hipnose.</p></div>
+          <div class="resposta"><p>Sim. A hipnoterapia faz parte das Práticas Integrativas e Complementares do SUS desde 2018, e os conselhos federais de medicina, psicologia e odontologia reconhecem a hipnose como recurso para os seus profissionais.</p><p>Hipnoterapeuta não é uma profissão regulamentada por conselho. A minha formação é de Hipnoterapeuta Master pela Universidade Brasileira de Hipnose, com formações complementares em programação neurolinguística, coaching e constelações sistêmicas.</p></div>
         </details>
         <details>
-          <summary>Posso fazer todo o processo online?<span class="mais" aria-hidden="true"></span></summary>
-          <div class="resposta"><p>Pode. A consulta online segue a mesma estrutura da presencial, e a hipnose se adapta bem à videochamada, porque o trabalho acontece pela voz e pela sua atenção. Basta um lugar tranquilo, internet estável e fones de ouvido.</p></div>
+          <summary>Posso fazer a consulta online?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>O atendimento online é para quem mora fora de {{CIDADE_CURTA}} ou tem algum impedimento para vir ao consultório. Nesses casos, a consulta segue a mesma estrutura da presencial, e a hipnose se adapta bem à videochamada, porque o trabalho acontece pela voz e pela sua atenção. Basta um lugar tranquilo, internet estável e fones de ouvido.</p></div>
         </details>
         <details>
           <summary>E se o meu caso não estiver entre os temas do site?<span class="mais" aria-hidden="true"></span></summary>
           <div class="resposta"><p>Me conte pelo WhatsApp. Se a hipnose clínica fizer sentido para o que você está vivendo, combinamos a avaliação. Se outro profissional for o melhor caminho, eu indico.</p><p>Em caso de crise ou de pensamentos de se machucar, procure ajuda imediata: CVV pelo 188 (ligação gratuita, 24 horas) ou SAMU pelo 192.</p></div>
+        </details>
+        <details>
+          <summary>Quanto custa a consulta de avaliação?<span class="mais" aria-hidden="true"></span></summary>
+          <div class="resposta"><p>A consulta de avaliação custa {{PRECO}}. Nela você conta o que está vivendo, tira as suas dúvidas sobre a hipnose e já passa por uma técnica de liberação emocional. Os valores das consultas seguintes são informados na avaliação, junto com o plano do seu processo.</p><p>Os atendimentos são de segunda a sexta, das 14h às 17h30.</p></div>
         </details>
         <details>
           <summary>Quantas consultas são necessárias?<span class="mais" aria-hidden="true"></span></summary>
@@ -883,6 +908,7 @@ p{margin:0}
       <div class="botoes entra" style="--i:2">
         <a class="btn btn-claro btn-agendar" data-wa href="#agendar">{{ICO_WA}}<span>Quero agendar minha consulta</span></a>
       </div>
+      <p class="final-info entra" style="--i:3">Consulta de avaliação: {{PRECO}}. {{HORARIO}}.</p>
     </div>
   </div>
 </section>
@@ -892,9 +918,9 @@ p{margin:0}
 <footer class="rodape escuro">
   <div class="caixa">
     <p class="nome">{{NOME}}</p>
-    <p class="prof">{{PROFISSAO}} | Especialista em ansiedade</p>
+    <p class="prof">{{PROFISSAO}} | Atendimento com foco em ansiedade</p>
     <a class="agende" data-wa href="#agendar">Agende sua consulta de avaliação</a>
-    <address>{{ENDERECO_RODAPE}}<br>Presencial e online.</address>
+    <address>{{ENDERECO_RODAPE}}<br>Presencial, e online para outras cidades.</address>
     <div class="redes">
       <a class="ico-redondo" data-ig href="{{INSTAGRAM}}" target="_blank" rel="noopener" aria-label="Instagram">{{ICO_IG}}</a>
       <a class="ico-redondo" data-wa href="#agendar" aria-label="WhatsApp">{{ICO_WA}}</a>

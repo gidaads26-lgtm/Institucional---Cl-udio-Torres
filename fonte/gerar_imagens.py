@@ -105,7 +105,7 @@ def og():
     d.line([x + 56, 86, x + 104, 86], fill=COBRE, width=2)
     d.text((x, 124), "Cláudio Torres", font=fonte(GF + "Bitter[wght].ttf", 54, "Regular"), fill=MARINHO)
     d.text((x, 196), "Hipnoterapeuta Clínico", font=fonte(INTER + "Inter-Medium.otf", 22), fill=TINTA)
-    d.text((x, 226), "Especialista em ansiedade", font=fonte(INTER + "Inter-Medium.otf", 22), fill="#8B5232")
+    d.text((x, 226), "Foco em ansiedade", font=fonte(INTER + "Inter-Medium.otf", 22), fill="#8B5232")
     d.line([x, 284, x + 380, 284], fill="#DCD8CE", width=1)
     tit = fonte(GF + "Bitter[wght].ttf", 33, "Light")
     tit_it = fonte(GF + "Bitter-Italic[wght].ttf", 33, "Light Italic")

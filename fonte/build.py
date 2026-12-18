@@ -17,11 +17,14 @@ UF = "MS"
 
 # Endereço completo com CEP. Enquanto estiver vazio, o site diz que o
 # endereço é enviado no agendamento e esconde o link do mapa.
-ENDERECO = ""          # ex.: "Rua Tal, 123, sala 4, Centro, Campo Grande/MS, 79000-000"
-CEP = ""
+ENDERECO = "Rua da Paz, 07, Jardim dos Estados, Campo Grande/MS, 79002-190"
+CEP = "79002-190"
+# Horário (do perfil no Google Meu Negócio) e valor da avaliação
+HORARIO = "Segunda a sexta, das 14h às 17h30"
+PRECO_AVALIACAO = "R$ 200"
 
 WHATSAPP = "556792115204"   # só números, com DDI e DDD
-TELEFONE_EXIBICAO = "+55 67 9211-5204"
+TELEFONE_EXIBICAO = "+55 67 99211-5204"
 INSTAGRAM = "https://www.instagram.com/claudiotorresterapeuta/"
 # Link do perfil no Google Meu Negócio. Vazio = abre uma busca no Google Maps.
 GOOGLE_NEGOCIO = "https://www.google.com/maps/place/Claudio+Torres+-+Terapeuta/@-20.4589606,-54.6022395,20z/data=!4m17!1m10!3m9!1s0x9486e7a7d7984b7f:0x8061a0202a027300!2sClaudio+Torres+-+Terapeuta!8m2!3d-20.4593148!4d-54.6048141!10e5!14m1!1BCgIgARICEAE!16s%2Fg%2F11zy31m0jf!3m5!1s0x9486e7a7d7984b7f:0x8061a0202a027300!8m2!3d-20.4593148!4d-54.6048141!16s%2Fg%2F11zy31m0jf?entry=ttu&g_ep=EgoyMDI2MTIwNy4wIKXMDSoASAFQAw%3D%3D"
@@ -29,7 +32,7 @@ GOOGLE_NEGOCIO = "https://www.google.com/maps/place/Claudio+Torres+-+Terapeuta/@
 # Endereço final do site (sem barra no fim). Troque pelo endereço da Vercel
 # ou pelo domínio próprio depois do primeiro deploy.
 DOMINIO = "https://institucionalclaudiotorres.vercel.app"
-OG_V = "5"   # aumente a cada troca da imagem de compartilhamento
+OG_V = "6"   # aumente a cada troca da imagem de compartilhamento
 
 # Fotos (em fonte/fotos/)
 FOTO_HERO = "hero.jpg"
@@ -54,7 +57,7 @@ FOTOS = os.path.join(AQUI, "fotos")
 SAIDA = os.path.join(AQUI, "..", "site", "index.html")
 
 TITULO_SEO = f"{NOME} | {PROFISSAO} em {CIDADE}"
-DESCRICAO = (f"{PROFISSAO} e especialista em ansiedade em {CIDADE} e online. "
+DESCRICAO = (f"{PROFISSAO} em {CIDADE}, com foco em ansiedade e atendimento online para outras cidades. "
              "Hipnose clínica e liberação emocional para ansiedade, depressão e mudança comportamental.")
 
 
@@ -122,9 +125,12 @@ def bloco_consultorio():
 
 def bloco_endereco():
     if ENDERECO:
-        mapa = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(ENDERECO)
-        return (f'<p>{html.escape(ENDERECO)}</p>'
-                f'<a class="link-mapa" href="{mapa}" target="_blank" rel="noopener">Ver no mapa{ICO["SETA"]}</a>')
+        mapa = GOOGLE_NEGOCIO or ("https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(ENDERECO))
+        end = html.escape(ENDERECO)
+        if CEP:
+            end = end.replace(CEP, f'<span style="white-space:nowrap">{CEP}</span>')
+        return (f'<p>{end}</p><p class="horario"><strong>Horário:</strong> {HORARIO}</p>'
+                f'<a class="link-mapa" href="{html.escape(mapa)}" target="_blank" rel="noopener">Ver no mapa{ICO["SETA"]}</a>')
     texto = f'<p>Em {CIDADE}. O endereço completo é enviado quando você agenda a sua consulta.</p>'
     if GOOGLE_NEGOCIO:
         texto += (f'<a class="link-mapa" href="{html.escape(GOOGLE_NEGOCIO)}" target="_blank" rel="noopener">'
@@ -163,7 +169,7 @@ def bloco_depoimentos():
 def jsonld():
     endereco = {"@type": "PostalAddress", "addressLocality": CIDADE_CURTA, "addressRegion": UF, "addressCountry": "BR"}
     if ENDERECO:
-        endereco["streetAddress"] = ENDERECO
+        endereco["streetAddress"] = "Rua da Paz, 07, Jardim dos Estados"
     if CEP:
         endereco["postalCode"] = CEP
     dados = {
@@ -172,7 +178,12 @@ def jsonld():
         "url": DOMINIO + "/", "image": f"{DOMINIO}/og-image.jpg?v={OG_V}",
         "telephone": TELEFONE_EXIBICAO, "address": endereco,
         "areaServed": [CIDADE, "Online"], "sameAs": [INSTAGRAM],
-        "founder": {"@type": "Person", "name": NOME, "jobTitle": PROFISSAO},
+        "founder": {"@type": "Person", "name": NOME, "jobTitle": PROFISSAO,
+                    "knowsAbout": ["Hipnose clínica", "Hipnoterapia", "Programação neurolinguística", "Coaching", "Constelações sistêmicas"]},
+        "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
+                                       "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                                       "opens": "14:00", "closes": "17:30"}],
+        "priceRange": PRECO_AVALIACAO,
     }
     return json.dumps(dados, ensure_ascii=False)
 
@@ -187,6 +198,7 @@ def main():
         "LINHA_CABECALHO": LINHA_CABECALHO, "CIDADE": CIDADE, "CIDADE_CURTA": CIDADE_CURTA,
         "DOMINIO": DOMINIO, "OG_V": OG_V, "WHATSAPP": WHATSAPP, "INSTAGRAM": INSTAGRAM,
         "GOOGLE_NEGOCIO": html.escape(google), "ENDERECO_RODAPE": rodape,
+        "HORARIO": HORARIO, "PRECO": PRECO_AVALIACAO,
         "GOOGLE_LABEL": "Perfil no Google" if GOOGLE_NEGOCIO else "Encontrar no Google Maps",
         "FOTO_HERO": data_uri(FOTO_HERO), "FOTO_SOBRE": data_uri(FOTO_SOBRE),
         "BLOCO_CONSULTORIO": bloco_consultorio(), "BLOCO_ENDERECO": bloco_endereco(),
