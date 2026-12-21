@@ -891,7 +891,7 @@ p{margin:0}
       </div>
       <div class="caixa-duvida caixa-anima" data-revela>
         <h3>Ficou alguma pergunta sem resposta?</h3>
-        <p>Mande a sua dúvida pelo WhatsApp e eu respondo pessoalmente.</p>
+        <p>Mande a sua dúvida pelo WhatsApp e a Ana, que cuida da agenda, responde.</p>
         <a class="btn btn-contorno" data-wa="duvida" href="#agendar">{{ICO_WA}}<span>Tirar dúvida pelo WhatsApp</span></a>
       </div>
     </div>
@@ -941,8 +941,8 @@ p{margin:0}
   "use strict";
   var WHATSAPP = "{{WHATSAPP}}";
   var NOME_CURTO = "{{PRIMEIRO_NOME}}";
-  var MSG_AGENDAR = "Olá, " + NOME_CURTO + "! Vim pelo site e gostaria de agendar uma consulta de avaliação.";
-  var MSG_DUVIDA = "Olá, " + NOME_CURTO + "! Vim pelo site e tenho uma dúvida sobre a hipnoterapia.";
+  var MSG_AGENDAR = "Olá! Vim pelo site e gostaria de agendar uma consulta de avaliação com o " + NOME_CURTO + ".";
+  var MSG_DUVIDA = "Olá! Vim pelo site do " + NOME_CURTO + " e tenho uma dúvida sobre a hipnoterapia.";
 
   var raiz = document.documentElement;
   var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -965,7 +965,7 @@ p{margin:0}
   }
   document.addEventListener("click", function(e){
     var a = e.target.closest("[data-wa],[data-ig]"); if(!a) return;
-    avisar(a.hasAttribute("data-ig") ? "Abrindo o Instagram de " + NOME_CURTO + "…" : "Abrindo o WhatsApp de " + NOME_CURTO + "…");
+    avisar(a.hasAttribute("data-ig") ? "Abrindo o Instagram de " + NOME_CURTO + "…" : "Abrindo o WhatsApp do consultório…");
   });
 
   // Ano automático
