@@ -17,10 +17,12 @@ UF = "MS"
 
 # Endereço completo com CEP. Enquanto estiver vazio, o site diz que o
 # endereço é enviado no agendamento e esconde o link do mapa.
-ENDERECO = "Rua da Paz, 07, Jardim dos Estados, Campo Grande/MS, 79002-190"
+RUA = "Rua da Paz, 17, Jardim dos Estados"
+ENDERECO = f"{RUA}, Campo Grande/MS, 79002-190"
 CEP = "79002-190"
 # Horário (do perfil no Google Meu Negócio) e valor da avaliação
-HORARIO = "Segunda a sexta, das 14h às 17h30"
+HORARIO = "Segunda a sexta, das 13h às 17h"
+INICIOS = "com início às 13h ou às 14h30"
 PRECO_AVALIACAO = "R$ 200"
 
 WHATSAPP = "556792115204"   # só números, com DDI e DDD
@@ -129,7 +131,7 @@ def bloco_endereco():
         end = html.escape(ENDERECO)
         if CEP:
             end = end.replace(CEP, f'<span style="white-space:nowrap">{CEP}</span>')
-        return (f'<p>{end}</p><p class="horario"><strong>Horário:</strong> {HORARIO}</p>'
+        return (f'<p>{end}</p><p class="horario"><strong>Horário:</strong> {HORARIO}, {INICIOS}.</p>'
                 f'<a class="link-mapa" href="{html.escape(mapa)}" target="_blank" rel="noopener">Ver no mapa{ICO["SETA"]}</a>')
     texto = f'<p>Em {CIDADE}. O endereço completo é enviado quando você agenda a sua consulta.</p>'
     if GOOGLE_NEGOCIO:
@@ -169,7 +171,7 @@ def bloco_depoimentos():
 def jsonld():
     endereco = {"@type": "PostalAddress", "addressLocality": CIDADE_CURTA, "addressRegion": UF, "addressCountry": "BR"}
     if ENDERECO:
-        endereco["streetAddress"] = "Rua da Paz, 07, Jardim dos Estados"
+        endereco["streetAddress"] = RUA
     if CEP:
         endereco["postalCode"] = CEP
     dados = {
@@ -182,7 +184,7 @@ def jsonld():
                     "knowsAbout": ["Hipnose clínica", "Hipnoterapia", "Programação neurolinguística", "Coaching", "Constelações sistêmicas"]},
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
                                        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                                       "opens": "14:00", "closes": "17:30"}],
+                                       "opens": "13:00", "closes": "17:00"}],
         "priceRange": PRECO_AVALIACAO,
     }
     return json.dumps(dados, ensure_ascii=False)
@@ -198,7 +200,7 @@ def main():
         "LINHA_CABECALHO": LINHA_CABECALHO, "CIDADE": CIDADE, "CIDADE_CURTA": CIDADE_CURTA,
         "DOMINIO": DOMINIO, "OG_V": OG_V, "WHATSAPP": WHATSAPP, "INSTAGRAM": INSTAGRAM,
         "GOOGLE_NEGOCIO": html.escape(google), "ENDERECO_RODAPE": rodape,
-        "HORARIO": HORARIO, "PRECO": PRECO_AVALIACAO,
+        "HORARIO": HORARIO, "INICIOS": INICIOS, "PRECO": PRECO_AVALIACAO,
         "GOOGLE_LABEL": "Perfil no Google" if GOOGLE_NEGOCIO else "Encontrar no Google Maps",
         "FOTO_HERO": data_uri(FOTO_HERO), "FOTO_SOBRE": data_uri(FOTO_SOBRE),
         "BLOCO_CONSULTORIO": bloco_consultorio(), "BLOCO_ENDERECO": bloco_endereco(),
