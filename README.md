@@ -34,3 +34,12 @@ Site institucional de uma página: Hipnoterapeuta Clínico, especialista em ansi
 1. Suba esta pasta num repositório do GitHub.
 2. Na Vercel, importe o repositório. Não precisa de framework nem de comando de build: o `vercel.json` já aponta para `site/`.
 3. Depois do primeiro deploy, copie o endereço final, coloque em `DOMINIO` no `build.py`, rode o build de novo e faça um novo commit.
+
+## Publicar na HostGator (endereço definitivo: claudiotorresterapeuta.com.br)
+
+1. Compacte o **conteúdo** da pasta `site/` num .zip: `index.html`, `.htaccess`, `og-image.jpg`, os ícones e a pasta `videos`.
+2. No cPanel, abra o Gerenciador de Arquivos, entre em `public_html` e clique em Carregar para enviar o .zip.
+3. Clique com o botão direito no .zip, escolha Extrair e deixe `/public_html` como destino. Depois, apague o .zip.
+4. O `.htaccess` é um arquivo oculto. Para vê-lo, use Configurações → Mostrar arquivos ocultos.
+5. A cada atualização do site, rode o build e repita os passos 1 a 3.
+

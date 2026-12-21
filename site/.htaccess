@@ -1,0 +1,26 @@
+# Site de Cláudio Torres: configuração para hospedagem Apache (HostGator)
+DirectoryIndex index.html
+
+# Abre sempre em https e sem "www"
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://claudiotorresterapeuta.com.br%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+AddType video/mp4 .mp4
+
+# Compressão do HTML
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript image/svg+xml
+</IfModule>
+
+# Cache: a página sempre atualizada; vídeos e imagens guardados no navegador por 30 dias
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+</IfModule>

@@ -33,8 +33,8 @@ GOOGLE_NEGOCIO = "https://www.google.com/maps/place/Claudio+Torres+-+Terapeuta/@
 
 # Endereço final do site (sem barra no fim). Troque pelo endereço da Vercel
 # ou pelo domínio próprio depois do primeiro deploy.
-DOMINIO = "https://institucionalclaudiotorres.vercel.app"
-OG_V = "6"   # aumente a cada troca da imagem de compartilhamento
+DOMINIO = "https://claudiotorresterapeuta.com.br"
+OG_V = "7"   # aumente a cada troca da imagem de compartilhamento
 
 # Fotos (em fonte/fotos/)
 FOTO_HERO = "hero.jpg"
